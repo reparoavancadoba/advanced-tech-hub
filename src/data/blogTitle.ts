@@ -25,10 +25,6 @@ const FROZEN_SLUGS = new Set<string>([
   "assistencia-tecnica-realme-salvador",
   "assistencia-tecnica-especializada-xiaomi-salvador",
   // Lote 5
-  "por-que-iphone-13-esquenta-muito",
-  "celular-carrega-mas-nao-liga-causas",
-  "celular-sem-sinal-nao-reconhece-chip",
-  "iphone-11-nao-carrega-conector-ou-bateria",
   "conserto-botao-power-volume-celular-salvador",
   // Lote 6
   "samsung-desligou-do-nada-e-nao-liga-mais",
@@ -36,7 +32,6 @@ const FROZEN_SLUGS = new Set<string>([
   "iphone-desligou-do-nada-e-nao-liga-mais",
   "celular-xiaomi-nao-liga-o-que-fazer",
   "diferenca-tela-original-primeira-linha",
-  "celular-tela-touch-nao-responde-partes",
   "conector-carga-iphone-mau-contato-limpeza-troca",
 ]);
 

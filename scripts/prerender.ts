@@ -167,7 +167,7 @@ const baseLocalBusinessSchema = {
     "sameAs": businessInfo.socials,
     "areaServed": businessInfo.areaServed.map((area: string) => ({
       "@type": "Place",
-      "name": `${area}, ${businessInfo.city} - ${businessInfo.state}`
+      "name": area.includes(',') ? area : `${area}, ${businessInfo.city} - ${businessInfo.state}`
     }))
 };
 

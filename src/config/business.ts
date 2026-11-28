@@ -34,5 +34,5 @@ export const businessInfo = {
     "https://instagram.com/reparoavancadosalvador",
     "https://facebook.com/reparoavancadosalvador"
   ],
-  areaServed: ["Boca do Rio", "Imbuí", "Pituba", "Brotas", "Costa Azul", "Stiep", "Caminho das Árvores", "Itaigara", "Rio Vermelho", "Patamares", "Piatã", "Itapuã", "Cabula", "Salvador"]
+  areaServed: ["Boca do Rio", "Imbuí", "Pituba", "Brotas", "Costa Azul", "Stiep", "Caminho das Árvores", "Itaigara", "Rio Vermelho", "Patamares", "Piatã", "Itapuã", "Cabula", "Barra", "Pituaçu", "Jardim Armação", "Salvador", "Lauro de Freitas, BA"]
 };

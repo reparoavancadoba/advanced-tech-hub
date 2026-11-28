@@ -3,9 +3,9 @@ import { BlogPost } from "./blogData";
 export const editorialPostsBatch3: BlogPost[] = [
   {
     slug: "por-que-iphone-13-esquenta-muito",
-      title: "iPhone 13 Esquentando Muito? Causas e O Que Fazer",
+      title: "iPhone 13 Esquentando Muito? Causas e O Que Fazer | Salvador",
     h1: "O que fazer quando o iPhone 13 esquenta muito? Causas e Solução Definitiva",
-    metaDescription: "iPhone 13 esquenta muito? Veja as causas mais comuns (bateria, apps, carregamento) e quando levar para avaliação grátis em Salvador.",
+    metaDescription: "iPhone 13 esquenta muito? Veja as causas (bateria, apps, carregamento) e quando levar. Avaliação grátis na Boca do Rio, Salvador. Garantia de 90 dias.",
     category: "iphone",
     brand: "Apple",
     model: "iPhone 13",

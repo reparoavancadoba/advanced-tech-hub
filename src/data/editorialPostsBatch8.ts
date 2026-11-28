@@ -288,9 +288,9 @@ export const editorialPostsBatch8: BlogPost[] = [
   },
   {
     slug: "celular-sem-sinal-nao-reconhece-chip",
-    title: "Celular Sem Sinal ou Não Reconhece o Chip? O Que Fazer",
+    title: "Celular Sem Sinal ou Sem Ler o Chip? O Que Fazer | Salvador",
     h1: "Celular Não Lê o Chip SIM ou Fica Sem Serviço",
-    metaDescription: "Celular sem sinal ou não reconhece o chip? Veja o que testar em casa e quando o problema é de hardware. Avaliação grátis na Boca do Rio, Salvador.",
+    metaDescription: "Celular sem sinal ou sem ler o chip? Veja o que testar em casa e quando é hardware. Avaliação grátis na Boca do Rio, Salvador, com 90 dias de garantia.",
     category: "conserto",
     brand: "Geral",
     model: "Todos",

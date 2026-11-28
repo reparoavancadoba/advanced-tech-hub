@@ -6,9 +6,9 @@ export const editorialPostsBatch11: BlogPost[] = [
   // ─── ARTIGO 1: iPhone 11 não carrega ────────────────────────────────────────
   {
     slug: "iphone-11-nao-carrega-conector-ou-bateria",
-    title: "iPhone 11 Não Carrega: Conector ou Bateria? Como Saber",
+    title: "iPhone 11 Não Carrega? Conector ou Bateria | Salvador",
     h1: "iPhone 11 Não Carrega: Conector ou Bateria?",
-    metaDescription: "iPhone 11 não carrega? Aprenda a diferenciar problema de conector e de bateria e saiba quando procurar a assistência. Avaliação grátis em Salvador.",
+    metaDescription: "iPhone 11 não carrega? Veja se é conector ou bateria. Atendemos Pituba, Barra, Patamares e toda Salvador, com avaliação grátis e 90 dias de garantia.",
     category: "iphone" as const,
     brand: "Apple",
     model: "iPhone 11",
@@ -344,9 +344,9 @@ export const editorialPostsBatch11: BlogPost[] = [
   // ─── ARTIGO 5: Celular carrega mas não liga ──────────────────────────────────
   {
     slug: "celular-carrega-mas-nao-liga-causas",
-    title: "Celular Carrega Mas Não Liga? Causas e Soluções",
+    title: "Celular Carrega Mas Não Liga? Causas e Testes | Salvador",
     h1: "Celular Carrega mas Não Liga: O Que Pode Ser?",
-    metaDescription: "Celular carrega mas não liga? Veja as causas (bateria, tela, software) e o que testar antes de levar à assistência. Avaliação grátis em Salvador.",
+    metaDescription: "Celular carrega mas não liga? Veja as causas e o que testar antes de levar. Atendemos toda Salvador, com avaliação grátis e 90 dias de garantia.",
     category: "conserto" as const,
     brand: "Geral",
     model: "Todos",
@@ -426,10 +426,9 @@ export const editorialPostsBatch11: BlogPost[] = [
   // ─── ARTIGO 6: Celular liga mas a tela não acende ───────────────────────────
   {
     slug: "celular-liga-mas-a-tela-nao-acende",
-    title: "Celular Liga Mas a Tela Não Acende? O Que Fazer",
+    title: "Celular Liga Mas a Tela Não Acende? O Que Fazer | Salvador",
     h1: "Celular Liga mas a Tela Não Acende: O Que Fazer?",
-    metaDescription:
-      "Celular liga, toca ou vibra, mas a tela fica preta? Veja como confirmar, as causas mais comuns e quando levar para avaliação grátis em Salvador.",
+    metaDescription: "Celular liga, toca ou vibra, mas a tela fica preta? Veja as causas e quando levar. Avaliação grátis na Boca do Rio, Salvador. Garantia de 90 dias.",
     category: "conserto" as const,
     brand: "Geral",
     model: "Todos",

@@ -138,7 +138,7 @@ const Localizacao = () => {
           <div className="flex flex-wrap justify-center gap-2">
             {[
               "Boca do Rio", "Pituba", "Imbuí", "Costa Azul", "Stiep", "Patamares",
-              "Jardim Armação", "Piatã", "Itapuã", "Stella Maris", "Barra", "Graça",
+              "Jardim Armação", "Pituaçu", "Piatã", "Itapuã", "Stella Maris", "Barra", "Graça",
               "Rio Vermelho", "Ondina", "Brotas", "Cabula", "Paralela", "Iguatemi",
               "Caminho das Árvores", "Itaigara", "Tancredo Neves", "Centro", "Lauro de Freitas"
             ].map((b) => (

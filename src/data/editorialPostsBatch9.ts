@@ -194,9 +194,9 @@ export const editorialPostsBatch9: BlogPost[] = [
   },
   {
     slug: "celular-tela-touch-nao-responde-partes",
-    title: "Touch do Celular Não Responde em Partes da Tela? Causas",
+    title: "Touch do Celular Não Responde em Partes da Tela? | Salvador",
     h1: "Tela do Celular: Touch Não Funciona ou Falha em Partes",
-    metaDescription: "Parte da tela do celular não responde ao toque? Veja as causas mais comuns e quando levar para avaliação grátis.",
+    metaDescription: "Parte da tela do celular não responde ao toque? Veja as causas e quando levar. Atendemos Boca do Rio, Pituba, Barra e Patamares. Avaliação grátis.",
     category: "conserto",
     brand: "Geral",
     model: "Todos",
