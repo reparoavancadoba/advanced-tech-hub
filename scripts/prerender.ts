@@ -10,6 +10,7 @@ import { informacoesPages, informacoesIndex } from '../src/data/informacoesData'
 import { getBlogTitles } from '../src/data/blogTitle';
 import { NO_WHATSAPP_POST_SLUGS, NO_WHATSAPP_NOTICE } from '../src/data/blogCtaRules';
 import { LOJA_META, LOJA_SECTIONS, LOJA_FAQ } from '../src/data/lojaData';
+import { getServicePageForPost } from "../src/data/servicePage";
 
 
 function parseMarkdown(text) {
@@ -178,27 +179,7 @@ const homeLocalBusinessSchema = {
 };
 
 // ── TOPIC CLUSTER MAPPING ──
-// Map each article to a service page based on keywords
-function getServicePageForPost(post: any): string {
-  if (post.serviceSlug) {
-    return post.serviceSlug.startsWith("/") ? post.serviceSlug : `/${post.serviceSlug}`;
-  }
-  const slug = post.slug.toLowerCase();
-  const title = (post.title || '').toLowerCase();
-  const service = (post.service || '').toLowerCase();
-  const h1 = (post.h1 || '').toLowerCase();
-  const combined = slug + ' ' + title + ' ' + service + ' ' + h1;
-
-  if (combined.match(/\b(tablet|ipad|tab)/)) return '/conserto-de-tablet';
-  if (combined.match(/\b(notebook|macbook|laptop|ssd|ram|dobradiça|teclado)/)) return '/conserto-de-notebook';
-  if (combined.match(/\b(agua|água|umidade|maresia|oxidação|oxidacao|molhou|banho|desoxida|caiu.*(agua|água|mar|piscina|vaso|chuva)|arroz)/)) return '/celular-caiu-na-agua';
-  if (combined.match(/\b(tela|display|touch|amoled|oled|incell|vidro|mancha|verde|branca|preta|linhas|fantasma|clicando.sozinho|lcd|trinca)/)) return '/troca-de-tela';
-  if (combined.match(/\b(bateria|descarreg|saúde|saude|incha|carrega.*rapido|esquenta|aquece|superaquec)/)) return '/troca-de-bateria';
-  if (combined.match(/\b(conector|carga|usb|carrega|não.carrega|nao.carrega|carreg)/)) return '/celular-nao-carrega';
-  if (combined.match(/\b(placa|micro.sold|reballing|curto|ci |face.id|biometria|loop|não.liga|nao.liga|apagou|maca|reiniciando|wifi|bluetooth|sinal|chip.*cinza)/)) return '/reparo-em-placa';
-  if (combined.match(/\b(não.liga|nao.liga|morto|apagou|desligou|power)/)) return '/celular-nao-liga';
-  return '/conserto-de-celular';
-}
+// getServicePageForPost vem de src/data/servicePage.ts (compartilhado com o React)
 
 // Define topic groups for cross-linking
 function getTopicGroup(post: any): string {

@@ -252,7 +252,7 @@ export const servicosConsolidados: Record<string, ServicoConsolidadoData> = {
   "conserto-de-tablet": {
     slug: "conserto-de-tablet",
     title: "Conserto de Tablet em Salvador | Reparo Avançado",
-    metaDescription: "Assistência técnica especializada em conserto de tablet em Salvador. Trocamos tela, bateria e reparamos placa de iPads e Galaxy Tabs com peças de alta qualidade.",
+    metaDescription: "Conserto de tablet em Salvador: troca de tela, bateria e reparo de placa de iPads e Galaxy Tabs. Avaliação grátis e 90 dias de garantia.",
     h1: "Conserto de Tablet em Salvador",
     description: "A Reparo Avançado oferece serviço técnico especializado para tablets das principais marcas. Sabemos o quanto o seu tablet é importante para trabalho, estudo ou entretenimento. Realizamos reparos complexos em placas, troca de telas que sofreram impacto e substituição de baterias viciadas.",
     supportedBrands: ["Apple (iPad, iPad Pro, iPad Air, iPad mini)", "Samsung (Galaxy Tab S, Tab A)", "Motorola", "Lenovo", "Xiaomi (Pad)"],

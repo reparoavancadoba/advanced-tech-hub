@@ -3,9 +3,9 @@ import { BlogPost } from "./blogData";
 export const editorialPostsBatch9: BlogPost[] = [
   {
     slug: "iphone-cameras-borrada-nao-abre-app",
-    title: "Câmera do iPhone Borrada, Tremendo ou Preta? Causas",
+    title: "Câmera do iPhone Borrada ou Preta? Causas | Salvador",
     h1: "Câmera do iPhone Borrada, Tremendo ou App Não Abre",
-    metaDescription: "Câmera do iPhone borrada, tremendo, preta ou o app não abre? Veja as causas (estabilizador óptico, placa) e quando o reparo é necessário. Avaliação grátis.",
+    metaDescription: "Câmera do iPhone borrada, preta ou app que não abre? Veja as causas e quando levar. Boca do Rio, Pituba e Barra. Avaliação grátis e 90 dias de garantia.",
     category: "apple",
     brand: "Apple",
     model: "iPhone",

@@ -508,9 +508,9 @@ export const editorialPostsBatch3: BlogPost[] = [
   },
   {
     slug: "camera-iphone-12-tremendo",
-      title: "Câmera do iPhone 12 Tremendo? Causas e Tem Conserto?",
-    h1: "Câmera do iPhone tremendo, fazendo barulho e sem focar? Como resolver",
-    metaDescription: "Câmera do iPhone 12 tremendo, fazendo barulho ou sem focar? Entenda o defeito no estabilizador óptico e quando tem conserto. Avaliação grátis em Salvador.",
+      title: "Câmera do iPhone 12 Tremendo? Tem Conserto? | Salvador",
+    h1: "Câmera do iPhone 12 tremendo, fazendo barulho e sem focar? Como resolver",
+    metaDescription: "Câmera do iPhone 12 tremendo ou sem focar? Veja as causas e quando tem conserto. Boca do Rio, Pituba e Barra. Avaliação grátis e 90 dias de garantia.",
     category: "iphone",
     brand: "Apple",
     model: "Linha iPhone",

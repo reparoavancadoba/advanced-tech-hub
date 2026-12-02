@@ -1,3 +1,4 @@
+import { getServicePageForPost } from "@/data/servicePage";
 import { useParams, Link, Navigate } from "react-router-dom";
 import { MessageCircle, ChevronRight, Sparkles, AlertTriangle, Info, ArrowRight, Clock } from "lucide-react";
 import { getPostBySlug, allPosts, categoryLabels } from "@/data/blogData";
@@ -209,7 +210,7 @@ const BlogPost = () => {
 
   const canonicalUrl = `https://site.reparoavancado.com.br/blog/${post.slug}`;
 
-  const matchedServiceUrl = post.serviceSlug ? `/${post.serviceSlug}` : "/servicos";
+  const matchedServiceUrl = getServicePageForPost(post);
 
   return (
     <SiteLayout>

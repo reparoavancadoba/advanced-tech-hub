@@ -514,10 +514,9 @@ export const editorialPostsBatch11: BlogPost[] = [
   // ─── ARTIGO 7: Modo de Manutenção Samsung ───────────────────────────────────
   {
     slug: "modo-de-manutencao-samsung-o-que-e",
-    title: "Modo de Manutenção do Samsung: O Que É e Como Ativar",
+    title: "Modo Manutenção Samsung: O Que É e Como Ativar",
     h1: "O Que É o Modo de Manutenção do Samsung?",
-    metaDescription:
-      "O que é o Modo de Manutenção do Samsung? Veja como ele protege suas fotos e dados e como ativar antes de levar o celular para a assistência técnica.",
+    metaDescription: "Modo Manutenção do Samsung: o que é, como ativar e como proteger suas fotos e dados antes de levar o celular à assistência. Avaliação grátis em Salvador.",
     category: "samsung" as const,
     brand: "Samsung",
     model: "Galaxy (modelos recentes)",
