@@ -111,3 +111,20 @@ Tabela para preenchimento em 12/11/2026 com os dados extraídos do Google Search
 - **Registrar sempre cliques e impressões brutos**, e não só o CTR, para as páginas dos Lotes 5, 6 e 7.
 - **Sem novas reescritas de título até lá**, para não misturar efeitos.
 - **PageSpeed mobile da home** (base de 79): ainda não medido nesta rodada.
+
+---
+
+## 5. Calendário de medição (criado em 02/12/2026)
+
+**Regra para todas as medições:** janelas do mesmo tamanho, cliques e impressões brutos (não só CTR), por página, e comparar com o site inteiro no mesmo período. Páginas novas não têm "antes": comparar entre si e contra a média do site.
+
+| Lote | O que mudou | Indexação | Medir em | Janela | Critério |
+|---|---|---|---|---|---|
+| 10 | Título/meta de 6 posts (28/11) | 28/11 em diante | **12/12/2026** | 29/11 a 12/12 vs 15/11 a 28/11 | CTR e cliques das 6 páginas vs site |
+| Correções (02/12) | Título/meta de 3 posts (camera-iphone-12-tremendo, iphone-cameras-borrada-nao-abre-app, modo-de-manutencao-samsung-o-que-e); link "Saiba mais" corrigido em ~60 posts | a definir | **16/12/2026** | 03/12 a 16/12 vs 19/11 a 02/12 | CTR dos 3 posts; links 404 internos = 0 |
+| 11 | 33 páginas novas por modelo e defeito | 04/12 a 14/12 (3 por dia) | **28/12/2026** e **11/01/2027** | desde a data de indexação de cada página | páginas com impressão > 0; posição média; cliques |
+| 12 | 38 páginas novas (mais modelos, mais "não liga" e "reiniciando") | 15/12 a 27/12 (3 por dia) | **10/01/2027** e **24/01/2027** | idem | idem |
+
+**Leitura honesta do que esperar:** página nova leva em geral de 2 a 6 semanas depois de indexada para ganhar impressões estáveis. Antes de 28/12 (Lote 11) e de 10/01 (Lote 12) não dá para concluir nada. Com poucos cliques, a diferença fica dentro do ruído: só afirmar efeito com pelo menos 10 cliques por grupo de páginas.
+
+**Decisão sobre mais páginas:** só criar novas depois da medição de 11/01/2027, e só nos modelos e defeitos que mostrarem impressões. Não escalar bairro x defeito (risco de página-porta; o conjunto atual de bairros teve 520 impressões e 2 cliques em 13 dias).
