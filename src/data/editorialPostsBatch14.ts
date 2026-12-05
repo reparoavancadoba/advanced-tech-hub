@@ -3,9 +3,9 @@ import { BlogPost, Category } from '../types';
 export const editorialPostsBatch14: BlogPost[] = [
   {
     slug: "tela-celular-clicando-sozinha-toque-fantasma-causas",
-    title: "Tela do Celular Clicando Sozinha? Toque Fantasma: Causas",
-    h1: "Tela do Celular Clicando Sozinha: Causas e Como Resolver",
-    metaDescription: "Tela clicando sozinha, abrindo apps ou digitando sem você tocar? Veja as causas do toque fantasma, o que testar em casa e quando levar. Avaliação grátis.",
+    title: "Celular Clicando Sozinho e Abrindo Tudo? Causas | Salvador",
+    h1: "Celular clicando na tela sozinho e abrindo tudo: causas e como resolver",
+    metaDescription: "Celular clicando sozinho e abrindo tudo? Veja as causas do toque fantasma e como resolver. Boca do Rio e Barra. Avaliação grátis, 90 dias de garantia.",
     category: "geral" as Category,
     brand: "Geral",
     model: "Todos",

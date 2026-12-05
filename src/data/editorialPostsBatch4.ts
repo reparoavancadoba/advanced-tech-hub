@@ -174,9 +174,9 @@ export const editorialPostsBatch4: BlogPost[] = [
   },
   {
     slug: "como-recuperar-fotos-celular-quebrado-nao-liga",
-    title: "Celular Quebrou e Não Liga: Como Recuperar Minhas Fotos?",
+    title: "Como Recuperar Fotos de Celular Quebrado ou Que Não Liga",
     h1: "Recuperação de Dados e Fotos em Celular Morto (Placa Queimada)",
-    metaDescription: "Seu celular pifou, foi esmagado ou caiu na água e não liga mais? Especialistas em recuperação de dados via microeletrônica em Salvador.",
+    metaDescription: "Celular quebrado ou que não liga? Veja quando dá para recuperar fotos e arquivos, mesmo com placa queimada. Avaliação grátis em Salvador.",
     category: "conserto",
     brand: "Geral",
     model: "Todos",

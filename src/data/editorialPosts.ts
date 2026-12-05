@@ -1866,9 +1866,9 @@ Oferecemos orçamento gratuito e diagnóstico técnico para o seu aparelho, com 
   },
   {
     slug: "celular-tela-preta-mas-funciona-salvador",
-    title: "Celular com Tela Preta mas Funciona?",
+    title: "Celular com Tela Preta Mas Funcionando? Causas | Salvador",
     h1: "Celular Ligado com Tela Preta: O Display Queimou ou É a Placa?",
-    metaDescription: "Seu celular está com a tela toda preta mas vibra, toca alarme e recebe ligações? Descubra se é apenas a tela ou problema na placa. Diagnóstico grátis.",
+    metaDescription: "Celular com tela preta mas funcionando ou vibrando? Veja se é a tela ou a placa. Boca do Rio, Pituba, Barra. Avaliação grátis, 90 dias de garantia.",
     category: "outros" as Category,
     brand: "Diversas",
     model: "Smartphones",

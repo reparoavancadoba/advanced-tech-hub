@@ -128,3 +128,5 @@ Tabela para preenchimento em 12/11/2026 com os dados extraídos do Google Search
 **Leitura honesta do que esperar:** página nova leva em geral de 2 a 6 semanas depois de indexada para ganhar impressões estáveis. Antes de 28/12 (Lote 11) e de 10/01 (Lote 12) não dá para concluir nada. Com poucos cliques, a diferença fica dentro do ruído: só afirmar efeito com pelo menos 10 cliques por grupo de páginas.
 
 **Decisão sobre mais páginas:** só criar novas depois da medição de 11/01/2027, e só nos modelos e defeitos que mostrarem impressões. Não escalar bairro x defeito (risco de página-porta; o conjunto atual de bairros teve 520 impressões e 2 cliques em 13 dias).
+
+| 13 | Titulo/meta de 4 posts (clicando sozinho, iPhone clicando sozinho, tela preta mas funcionando, recuperar fotos) em 05/12 | a definir (15/12 em diante, na fila) | **19/12/2026** | 06/12 a 19/12 vs 22/11 a 05/12 | CTR e cliques das 4 paginas; consulta alvo "celular clicando na tela sozinho" |

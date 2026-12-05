@@ -115,9 +115,9 @@ export const editorialPostsBatch6: BlogPost[] = [
   },
   {
     slug: "touch-tela-iphone-clicando-sozinho-fantasma",
-    title: "Ghost Touch: Tela Clicando Sozinha e Abrindo Apps",
+    title: "iPhone Clicando Sozinho na Tela? Toque Fantasma | Salvador",
     h1: "Toque Fantasma: Celular Mexendo Sozinho e Como Resolver",
-    metaDescription: "O touch do seu celular está maluco, digitando coisas e ligando para as pessoas sozinho? Entenda o perigo do Ghost Touch e por que você precisa trocar a.",
+    metaDescription: "iPhone clicando sozinho, abrindo apps e digitando sem você tocar? Veja o que é o toque fantasma e quando trocar a tela. Avaliação grátis em Salvador.",
     category: "conserto",
     brand: "Geral",
     model: "Todos",
