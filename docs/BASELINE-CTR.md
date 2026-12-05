@@ -122,11 +122,13 @@ Tabela para preenchimento em 12/11/2026 com os dados extraídos do Google Search
 |---|---|---|---|---|---|
 | 10 | Título/meta de 6 posts (28/11) | 28/11 em diante | **12/12/2026** | 29/11 a 12/12 vs 15/11 a 28/11 | CTR e cliques das 6 páginas vs site |
 | Correções (02/12) | Título/meta de 3 posts (camera-iphone-12-tremendo, iphone-cameras-borrada-nao-abre-app, modo-de-manutencao-samsung-o-que-e); link "Saiba mais" corrigido em ~60 posts | a definir | **16/12/2026** | 03/12 a 16/12 vs 19/11 a 02/12 | CTR dos 3 posts; links 404 internos = 0 |
-| 11 | 33 páginas novas por modelo e defeito | 04/12 a 14/12 (3 por dia) | **28/12/2026** e **11/01/2027** | desde a data de indexação de cada página | páginas com impressão > 0; posição média; cliques |
-| 12 | 38 páginas novas (mais modelos, mais "não liga" e "reiniciando") | 15/12 a 28/12 (3 por dia, 41 URLs com as 3 corrigidas) | **10/01/2027** e **24/01/2027** | idem | idem |
+| 11 | 33 páginas novas por modelo e defeito | feita manualmente até 05/12 (33 URLs) | **19/12/2026** e **05/01/2027** | desde a data de indexação de cada página | páginas com impressão > 0; posição média; cliques |
+| 12 | 38 páginas novas (mais modelos, mais "não liga" e "reiniciando") | 06/12 a 09/12 (manual, até 11 por dia, fila total de 71 URLs) | **23/12/2026** e **09/01/2027** | idem | idem |
 
 **Leitura honesta do que esperar:** página nova leva em geral de 2 a 6 semanas depois de indexada para ganhar impressões estáveis. Antes de 28/12 (Lote 11) e de 10/01 (Lote 12) não dá para concluir nada. Com poucos cliques, a diferença fica dentro do ruído: só afirmar efeito com pelo menos 10 cliques por grupo de páginas.
 
-**Decisão sobre mais páginas:** só criar novas depois da medição de 11/01/2027, e só nos modelos e defeitos que mostrarem impressões. Não escalar bairro x defeito (risco de página-porta; o conjunto atual de bairros teve 520 impressões e 2 cliques em 13 dias).
+**Decisão sobre mais páginas:** só criar novas depois da medição de 09/01/2027, e só nos modelos e defeitos que mostrarem impressões. Não escalar bairro x defeito (risco de página-porta; o conjunto atual de bairros teve 520 impressões e 2 cliques em 13 dias).
 
-**Lote 13 (05/12/2026):** titulo/meta de 4 posts com a consulta real (celular clicando sozinho, iPhone clicando sozinho, tela preta mas funcionando, recuperar fotos). Medir em **19/12/2026**, janelas 06/12-19/12 vs 22/11-05/12, CTR e cliques das 4 paginas.
+**Lote 13 (05/12/2026):** titulo/meta de 4 posts com a consulta real (celular clicando sozinho, iPhone clicando sozinho, tela preta mas funcionando, recuperar fotos). Indexadas até 09/12. Medir em **23/12/2026**, janelas 10/12-23/12 vs 26/11-09/12, CTR e cliques das 4 paginas.
+
+**Atualização de 05/12/2026:** a indexação deixou de ser 3 por dia no Chrome agendado e passou a ser manual (até 11 por dia), terminando em 09/12. As datas de medição acima foram antecipadas por isso. Indexar não é ranquear: a primeira leitura mostra só se a página apareceu na busca; a leitura final é a que vale para decidir.
