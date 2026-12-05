@@ -472,7 +472,7 @@ const BlogPost = () => {
 
           {/* Final CTA Banner */}
           {!hideWhatsApp && (
-          <div className="mt-16 bg-[#0066FF] rounded-2xl p-8 md:p-12 text-center shadow-2xl">
+          <div className="hidden md:block mt-16 bg-[#0066FF] rounded-2xl p-8 md:p-12 text-center shadow-2xl">
             <h2 className="text-3xl font-bold text-white mb-4">
               Pronto pra resolver?
             </h2>
