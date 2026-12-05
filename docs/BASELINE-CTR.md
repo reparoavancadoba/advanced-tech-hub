@@ -129,4 +129,4 @@ Tabela para preenchimento em 12/11/2026 com os dados extraídos do Google Search
 
 **Decisão sobre mais páginas:** só criar novas depois da medição de 11/01/2027, e só nos modelos e defeitos que mostrarem impressões. Não escalar bairro x defeito (risco de página-porta; o conjunto atual de bairros teve 520 impressões e 2 cliques em 13 dias).
 
-| 13 | Titulo/meta de 4 posts (clicando sozinho, iPhone clicando sozinho, tela preta mas funcionando, recuperar fotos) em 05/12 | a definir (15/12 em diante, na fila) | **19/12/2026** | 06/12 a 19/12 vs 22/11 a 05/12 | CTR e cliques das 4 paginas; consulta alvo "celular clicando na tela sozinho" |
+**Lote 13 (05/12/2026):** titulo/meta de 4 posts com a consulta real (celular clicando sozinho, iPhone clicando sozinho, tela preta mas funcionando, recuperar fotos). Medir em **19/12/2026**, janelas 06/12-19/12 vs 22/11-05/12, CTR e cliques das 4 paginas.
