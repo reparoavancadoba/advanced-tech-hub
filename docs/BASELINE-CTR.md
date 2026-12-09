@@ -125,10 +125,32 @@ Tabela para preenchimento em 12/11/2026 com os dados extraídos do Google Search
 | 11 | 33 páginas novas por modelo e defeito | feita manualmente até 05/12 (33 URLs) | **19/12/2026** e **05/01/2027** | desde a data de indexação de cada página | páginas com impressão > 0; posição média; cliques |
 | 12 | 38 páginas novas (mais modelos, mais "não liga" e "reiniciando") | 06/12 a 09/12 (manual, até 11 por dia, fila total de 71 URLs) | **23/12/2026** e **09/01/2027** | idem | idem |
 
-**Leitura honesta do que esperar:** página nova leva em geral de 2 a 6 semanas depois de indexada para ganhar impressões estáveis. Antes de 28/12 (Lote 11) e de 10/01 (Lote 12) não dá para concluir nada. Com poucos cliques, a diferença fica dentro do ruído: só afirmar efeito com pelo menos 10 cliques por grupo de páginas.
+**Leitura honesta do que esperar:** página nova leva em geral de 2 a 6 semanas depois de indexada para ganhar impressões estáveis. Antes de 05/01/2027 (Lote 11) e de 09/01/2027 (Lote 12) não dá para concluir nada. Com poucos cliques, a diferença fica dentro do ruído: só afirmar efeito com pelo menos 10 cliques por grupo de páginas.
 
 **Decisão sobre mais páginas:** só criar novas depois da medição de 09/01/2027, e só nos modelos e defeitos que mostrarem impressões. Não escalar bairro x defeito (risco de página-porta; o conjunto atual de bairros teve 520 impressões e 2 cliques em 13 dias).
 
 **Lote 13 (05/12/2026):** titulo/meta de 4 posts com a consulta real (celular clicando sozinho, iPhone clicando sozinho, tela preta mas funcionando, recuperar fotos). Indexadas até 09/12. Medir em **23/12/2026**, janelas 10/12-23/12 vs 26/11-09/12, CTR e cliques das 4 paginas.
 
 **Atualização de 05/12/2026:** a indexação deixou de ser 3 por dia no Chrome agendado e passou a ser manual (até 11 por dia), terminando em 09/12. As datas de medição acima foram antecipadas por isso. Indexar não é ranquear: a primeira leitura mostra só se a página apareceu na busca; a leitura final é a que vale para decidir.
+
+### 5.1 Indexação concluída (registro de 09/12/2026)
+
+Pedido de indexação manual no Search Console, fila de 71 URLs (Lote 11, Lote 12 e páginas corrigidas), feita de **03/12/2026 a 09/12/2026**, 11 por dia. A última leva (7 URLs) foi em 09/12. Sem edição do site e sem deploy nesta etapa.
+
+Datas de medição mantidas: 12/12, 16/12, 19/12, 23/12, 05/01/2027 e 09/01/2027. Duas ressalvas de leitura:
+- O Search Console atrasa 2 a 3 dias: a leitura de 12/12 só fecha de forma confiável a partir de 14/12; a de 16/12, a partir de 18/12.
+- Para as URLs indexadas em 08 e 09/12, a leitura de 16/12 e a de 19/12 têm só 7 a 11 dias de vida: valem apenas para ver se a página apareceu, não para concluir efeito.
+
+### 5.2 Checklist de medição no Search Console
+
+Para cada leitura (Desempenho > Resultados da pesquisa > filtrar por página, data de início e fim em janelas do mesmo tamanho):
+- [ ] Exportar por página: impressões, cliques, CTR e posição média.
+- [ ] Mesmo recorte para a janela de comparação (linha de base) e para o site inteiro no mesmo período.
+- [ ] Registrar valores brutos de cliques e impressões, não só o CTR.
+- [ ] Posts com título/meta alterado (Lotes 10, 13 e Correções): CTR e cliques de cada um vs o site, na janela anterior de mesmo tamanho.
+- [ ] Páginas novas (Lotes 11 e 12): quantas tiveram impressão maior que 0, posição média e cliques; comparar entre si e contra a média do site (não há "antes").
+- [ ] Consultas: top consultas por grupo de páginas (iPhone 11, 12, 13, Poco X3, "não liga/desligou").
+- [ ] Canibalização: consultas de "iPhone não liga" em que apareça mais de uma URL do site.
+- [ ] Inspeção de URL (amostra de 5 a 10 páginas novas): confirmar "URL está no Google".
+- [ ] Só afirmar efeito com pelo menos 10 cliques por grupo de páginas; abaixo disso, tratar como ruído.
+- [ ] Anotar mudanças externas na janela (feriado, atualização do Google, mudanças no site) antes de concluir.
