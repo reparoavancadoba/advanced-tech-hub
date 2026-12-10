@@ -339,9 +339,9 @@ export const editorialPostsBatch6: BlogPost[] = [
   },
   {
     slug: "botao-power-iphone-afundado-nao-clica",
-    title: "Botão Power (Ligar) do iPhone Afundou ou Não Clica?",
+    title: "Botão Power do iPhone Afundou ou Não Clica? | Salvador",
     h1: "Conserto de Botão de Volume e Power de Celulares",
-    metaDescription: "Seu celular não bloqueia mais a tela ou você precisa colocar muita força no botão lateral? Resolvemos botões travados, afundados e moles em Salvador.",
+    metaDescription: "Botão power do iPhone afundado, mole ou que não clica? Veja as causas e quando trocar. Avaliação grátis na Boca do Rio, Salvador.",
     category: "iphone",
     brand: "Apple / Geral",
     model: "Todos",

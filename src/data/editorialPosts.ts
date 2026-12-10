@@ -702,7 +702,7 @@ Oferecemos orçamento gratuito e diagnóstico técnico para o seu aparelho, com 
       { question: "Qual o prazo do conserto de Realme e Poco?", answer: "A maioria dos conserto é feita no mesmo dia. Para casos que exigem peça sob encomenda, o prazo é de 2 a 5 dias úteis." }
     ],
     sections: [],
-    relatedSlugs: ["xiaomi-poco-reiniciando-sozinho-salvador", "biometria-tela-parou-troca-amoled-salvador", "assistencia-tecnica-realme-salvador"]
+    relatedSlugs: ["xiaomi-poco-reiniciando-sozinho-salvador", "poco-x4-pro-nao-carrega-salvador", "realme-8-bateria-acabando-rapido-salvador", "assistencia-tecnica-realme-salvador"]
   },
   {
     slug: "motorola-nao-carrega-avaliacao-salvador",
@@ -1255,7 +1255,7 @@ Oferecemos orçamento gratuito e diagnóstico técnico para o seu aparelho, com 
   // ═══════════════════════════════════════════
   {
     slug: "celular-nao-liga-motivos-salvador",
-    title: "Celular Não Liga Mais? Testes em Casa e Quando Levar",
+    title: "Celular Não Liga? Testes em Casa e Quando Levar | Salvador",
     h1: "Meu Celular Não Liga Mais: Tela Preta, Morto ou Apenas Descarregado?",
     metaDescription: "Celular não liga mais e a tela está preta? Veja testes simples para fazer em casa e quando levar para avaliação grátis na Boca do Rio, Salvador.",
     category: "outros" as Category,

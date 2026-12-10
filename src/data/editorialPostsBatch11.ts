@@ -35,8 +35,8 @@ export const editorialPostsBatch11: BlogPost[] = [
     costInfo:
       "Diagnóstico gratuito do sistema de carga. Valor do reparo definido apenas depois de identificar a peça com defeito — conector ou bateria.",
     relatedSlugs: [
-      "iphone-15-nao-carrega-usb-c",
-      "troca-de-bateria-iphone-salvador-saude-100",
+      "iphone-11-nao-liga-salvador",
+      "iphone-11-tela-quebrada-troca-salvador",
       "por-que-iphone-13-esquenta-muito",
     ],
     isEditorial: true,

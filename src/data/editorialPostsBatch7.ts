@@ -247,7 +247,7 @@ export const editorialPostsBatch7: BlogPost[] = [
   },
   {
     slug: "bateria-celular-descarregando-rapido",
-    title: "Bateria Descarregando Rápido? Como Resolver",
+    title: "Bateria Descarregando Rápido? Causas e Solução | Salvador",
     h1: "Bateria do celular descarregando rápido? Veja o que pode estar acontecendo",
     metaDescription: "Seu celular descarrega rápido demais, esquenta ou desliga sozinho? Entenda as causas para o consumo elevado e saiba quando é hora de trocar a bateria.",
     category: "conserto",

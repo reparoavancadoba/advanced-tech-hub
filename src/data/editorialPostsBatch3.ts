@@ -27,7 +27,7 @@ export const editorialPostsBatch3: BlogPost[] = [
     solution: "Na Reparo Avançado, iniciamos com um diagnóstico termográfico para identificar o ponto exato do aquecimento. Se for bateria, instalamos uma peça premium certificada. Se for falha na placa, nossa equipe de microeletrônica reconstrói a trilha em curto.",
     whenToSeek: "Se o seu aparelho está travando por calor, exibindo a tela de alerta térmico ou perdendo bateria assustadoramente rápido (caindo de 100% para 20% em poucas horas).",
     costInfo: "O orçamento do diagnóstico é gratuito via WhatsApp. Em casos de troca de bateria, o serviço é rápido e com garantia. Se for reparo de placa, o valor dependerá da complexidade, sempre transparente antes do serviço.",
-    relatedSlugs: ["troca-bateria-iphone-salvador", "reparo-placa-celular-salvador-vale-a-pena", "reparo-face-id-iphone-salvador", "vidro-traseiro-iphone-reparo-laser-salvador"],
+    relatedSlugs: ["iphone-13-nao-liga-salvador", "iphone-13-bateria-durando-pouco-salvador", "iphone-13-nao-carrega-salvador", "troca-bateria-iphone-salvador"],
     isEditorial: true,
     author: "Equipe Reparo Avançado",
     datePublished: "2026-07-04",
