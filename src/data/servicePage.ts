@@ -47,3 +47,20 @@ export function getServicePageForPost(post: PostLike): string {
   if (combined.match(/\b(não.liga|nao.liga|morto|apagou|desligou|power)/)) return "/celular-nao-liga";
   return "/conserto-de-celular";
 }
+
+// Segundo link de servico, com ancora propria, so em posts escolhidos a mao
+// (tem trafego e nao subiram). Renderizado pelo prerender e pelo React.
+export const EXTRA_SERVICE_LINKS: Record<string, { before: string; to: string; label: string }> = {
+  "iphone-11-nao-carrega-conector-ou-bateria": { before: "Se o problema continuar depois dos testes, veja como funciona o", to: "/conserto-de-iphone", label: "conserto de iPhone em Salvador" },
+  "por-que-iphone-13-esquenta-muito": { before: "Se o aquecimento não passar, conheça nosso", to: "/conserto-de-iphone", label: "conserto de iPhone na Boca do Rio" },
+  "iphone-15-nao-carrega-usb-c": { before: "Para outros defeitos do aparelho, veja a página de", to: "/conserto-de-iphone", label: "conserto de iPhone" },
+  "iphone-14-pro-max-conserto-salvador": { before: "Veja todos os reparos que fazemos na página de", to: "/conserto-de-iphone", label: "conserto de iPhone em Salvador" },
+  "assistencia-tecnica-iphone-salvador-especializada": { before: "A lista completa de serviços está na página de", to: "/conserto-de-iphone", label: "conserto de iPhone em Salvador" },
+  "face-id-parou-de-funcionar": { before: "Veja também outros reparos na página de", to: "/conserto-de-iphone", label: "conserto de iPhone" },
+  "camera-iphone-tremula-manchas-salvador": { before: "Além da câmera, fazemos tela, bateria e placa: veja o", to: "/conserto-de-iphone", label: "conserto de iPhone em Salvador" },
+  "iphone-descarregando-rapido-calor-salvador": { before: "Se não for a bateria, veja os outros casos em", to: "/conserto-de-iphone", label: "conserto de iPhone" },
+  "conserto-placa-mae-iphone-curto": { before: "Nem todo defeito é na placa. Veja os demais reparos em", to: "/conserto-de-iphone", label: "conserto de iPhone em Salvador" },
+  "celular-carrega-mas-nao-liga-causas": { before: "Se o aparelho continuar sem ligar, veja como funciona o", to: "/conserto-de-celular", label: "conserto de celular em Salvador" },
+  "garantia-de-conserto-de-celular-o-que-perguntar": { before: "Veja o que fazemos na página de", to: "/conserto-de-celular", label: "conserto de celular em Salvador" },
+  "samsung-nao-reconhece-cartao-sd-armazenamento": { before: "Se o defeito for no aparelho, conheça nosso", to: "/conserto-de-celular", label: "conserto de celular" },
+};

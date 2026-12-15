@@ -25,7 +25,7 @@ const ServicoConsolidado = ({ slug }: ServicoConsolidadoProps) => {
   const waLink = "https://wa.me/5571991981437";
 
   const benefits = [
-    { icon: Zap, title: "Atendimento Rápido", desc: "A maioria dos conserto realizados no mesmo dia, no máximo em 1 hora." },
+    { icon: Zap, title: "Atendimento Direto na Loja", desc: "Sem agendamento, por ordem de chegada, com orçamento antes do serviço." },
     { icon: ShieldCheck, title: "Garantia por Escrito", desc: "Fornecemos garantia de 3 meses em todas as peças premium instaladas." },
     { icon: Wrench, title: "Laboratório de Ponta", desc: "Equipamentos profissionais de soldagem BGA, microscópios e ferramentas específicas." },
   ];
@@ -128,7 +128,7 @@ const ServicoConsolidado = ({ slug }: ServicoConsolidadoProps) => {
               {service.h1}
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground mb-8 leading-relaxed">
-              {service.description} Oferecemos diagnósticos precisos e conserto com agilidade e alto padrão profissional.
+              {service.description}
             </p>
             <a
               href={waLink}
@@ -220,6 +220,39 @@ const ServicoConsolidado = ({ slug }: ServicoConsolidadoProps) => {
           </div>
         </div>
       </section>
+
+      {service.sections && service.sections.length > 0 && (
+        <section className="pb-20">
+          <div className="container mx-auto px-4 max-w-4xl space-y-10">
+            {service.sections.map((sec) => (
+              <div key={sec.title}>
+                <h2 className="text-2xl font-bold mb-4 text-foreground">{sec.title}</h2>
+                {sec.paragraphs.map((p, i) => (
+                  <p key={i} className="text-muted-foreground leading-relaxed mb-4">{p}</p>
+                ))}
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {service.links && service.links.length > 0 && (
+        <section className="pb-20">
+          <div className="container mx-auto px-4 max-w-4xl">
+            <h2 className="text-2xl font-bold mb-6 text-foreground">Veja também</h2>
+            <ul className="grid sm:grid-cols-2 gap-3">
+              {service.links.map((l) => (
+                <li key={l.to}>
+                  <Link to={l.to} className="flex items-center justify-between gap-2 bg-card border border-border rounded-xl px-4 py-3 text-sm font-medium text-foreground hover:border-primary hover:text-primary transition-all">
+                    {l.label}
+                    <ChevronRight className="w-4 h-4 shrink-0" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {/* FAQ Section (Visible on page) */}
       <section className="py-20 bg-secondary/20 border-t border-border">

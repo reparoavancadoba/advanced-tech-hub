@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import { MessageCircle, MapPin, Smartphone, Battery, Cpu, BatteryCharging, Power, Droplet, Wrench, ChevronRight, HelpCircle, FileText } from "lucide-react";
+import { MessageCircle, MapPin, Smartphone, Battery, Cpu, BatteryCharging, Power, Droplet, Wrench, ChevronRight, HelpCircle, FileText, Tablet, Laptop } from "lucide-react";
 import SiteLayout from "@/components/SiteLayout";
 import { servicesHubList } from "@/data/servicosConsolidadosData";
 import { listLocaisConsolidados } from "@/data/locaisConsolidadosData";
@@ -11,9 +11,12 @@ const serviceIcons: Record<string, React.ElementType> = {
   "troca-de-bateria": Battery,
   "reparo-em-placa": Cpu,
   "conserto-de-celular": Wrench,
-  "celular-motorola-nao-carrega": BatteryCharging,
-  "celular-nao-liga-motivos-salvador": Power,
-  "celular-caiu-na-agua": Droplet
+  "celular-nao-carrega": BatteryCharging,
+  "celular-nao-liga": Power,
+  "celular-caiu-na-agua": Droplet,
+  "conserto-de-iphone": Smartphone,
+  "conserto-de-tablet": Tablet,
+  "conserto-de-notebook": Laptop
 };
 
 const Servicos = () => {

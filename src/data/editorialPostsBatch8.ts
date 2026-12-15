@@ -151,7 +151,7 @@ export const editorialPostsBatch8: BlogPost[] = [
     brand: "Geral",
     model: "Todas as marcas",
     service: "Upgrade de SSD e Memória",
-    serviceSlug: "conserto-de-celular",
+    serviceSlug: "conserto-de-notebook",
     description: "Um guia definitivo sobre lentidão em notebooks. Entenda a diferença entre gargalos de armazenamento (HD vs SSD), insuficiência de memória RAM e lentidão térmica.",
     problems: [
       "Notebook demora mais de 3 minutos para ligar",

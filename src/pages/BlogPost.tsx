@@ -1,4 +1,4 @@
-import { getServicePageForPost } from "@/data/servicePage";
+import { getServicePageForPost, EXTRA_SERVICE_LINKS } from "@/data/servicePage";
 import { useParams, Link, Navigate } from "react-router-dom";
 import { MessageCircle, ChevronRight, Sparkles, AlertTriangle, Info, ArrowRight, Clock } from "lucide-react";
 import { getPostBySlug, allPosts, categoryLabels } from "@/data/blogData";
@@ -211,6 +211,7 @@ const BlogPost = () => {
   const canonicalUrl = `https://site.reparoavancado.com.br/blog/${post.slug}`;
 
   const matchedServiceUrl = getServicePageForPost(post);
+  const extraService = EXTRA_SERVICE_LINKS[post.slug];
 
   return (
     <SiteLayout>
@@ -401,6 +402,12 @@ const BlogPost = () => {
                     <Link to={matchedServiceUrl} className="inline-flex items-center gap-2 text-[#0066FF] font-bold hover:underline text-lg">
                       Saiba mais sobre {getBrandDisplayName(post.category) || "nossos serviços"} <ArrowRight className="w-5 h-5" />
                     </Link>
+                    {extraService && (
+                      <p className="mt-4">
+                        {extraService.before}{" "}
+                        <Link to={extraService.to} className="text-[#0066FF] font-semibold hover:underline">{extraService.label}</Link>.
+                      </p>
+                    )}
                   </div>
                 </article>
               </div>

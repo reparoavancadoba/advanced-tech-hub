@@ -12,6 +12,10 @@ export interface ServicoConsolidadoData {
   supportedBrands: string[];
   problems: string[];
   solution: string;
+  // Blocos de texto extras (React e prerender)
+  sections?: { title: string; paragraphs: string[] }[];
+  // Links para paginas de modelo/defeito e servicos relacionados
+  links?: { to: string; label: string }[];
   faqs: FAQItem[];
 }
 
@@ -19,30 +23,97 @@ export const servicosConsolidados: Record<string, ServicoConsolidadoData> = {
 
   "conserto-de-iphone": {
     slug: "conserto-de-iphone",
-    title: "Troca de Tela iPhone em Salvador | Reparo Avançado",
-    metaDescription: "Troca de tela de iPhone, bateria, Face ID, câmera e placa em Salvador. Avaliação gratuita, orçamento pelo WhatsApp e 90 dias de garantia na Boca do Rio.",
-    description: "Seu iPhone parou? Conte com a nossa assistência técnica iphone para um conserto rápido. <h2>Assistência Técnica iPhone: Serviços</h2> Realizamos os serviços reais: tela, bateria, placa, Face ID, câmera, conector, e realizamos diagnóstico antes do orçamento.",
-    shortName: "Conserto de iPhone",
-    h1: "Conserto de iPhone e troca de tela em Salvador",
-    supportedBrands: ["iPhone (Apple)"],
-    problems: ["Tela quebrada", "Bateria viciada", "Placa em curto", "Face ID parou", "Câmera falhando"],
-    solution: "Os serviços reais (tela, bateria, placa, Face ID, câmera, conector) são realizados com peças premium e diagnóstico antes do orçamento.",
-    contentHtml: `<p>Procurando por <strong>conserto de iphone salvador</strong>? A Reparo Avançado é a sua <strong>assistência técnica iphone</strong> de confiança na Boca do Rio. Temos técnicos qualificados para resolver qualquer defeito no seu dispositivo da Apple.</p>
-    <p>Nossos serviços incluem a substituição de tela com display premium, troca de bateria para recuperar a saúde 100%, manutenção do conector de carga (Lightning/USB-C), conserto de câmera traseira, recuperação de Face ID e reparos de placa que outras assistências condenam.</p>`,
+    title: "Conserto de iPhone em Salvador: Tela, Bateria e Face ID",
+    h1: "Conserto de iPhone em Salvador",
+    metaDescription: "Conserto de iPhone em Salvador: tela, bateria, conector, câmera, Face ID e placa. Avaliação grátis e 90 dias de garantia na Boca do Rio.",
+    description: "A Reparo Avançado conserta iPhone em Salvador, com loja na Boca do Rio: troca de tela e bateria, conector de carga, câmera, Face ID e reparo de placa. A avaliação é gratuita, o orçamento vem antes do serviço e a garantia é de 90 dias.",
+    supportedBrands: [
+      "iPhone 7 e 8",
+      "iPhone X e XR",
+      "iPhone 11",
+      "iPhone 12",
+      "iPhone 13",
+      "iPhone 14",
+      "iPhone 15"
+    ],
+    problems: [
+      "Tela quebrada, com linhas, manchas ou toque falhando",
+      "Bateria acabando rápido ou aparelho desligando com carga",
+      "iPhone que desligou do nada e não liga mais, ou parou na maçã",
+      "Não carrega ou só carrega com o cabo em certa posição",
+      "Face ID indisponível",
+      "Câmera tremendo, borrada ou com tela preta"
+    ],
+    solution: "O técnico testa o aparelho antes de indicar qualquer peça, porque o mesmo sintoma pode ter causas diferentes: um iPhone que não liga pode estar com a bateria, a tela, o conector ou a placa com defeito. Você recebe o orçamento e só então decide se quer fazer o reparo.",
+    sections: [
+      {
+        title: "Meu iPhone desligou e não liga mais: o que fazer",
+        paragraphs: [
+          "Primeiro, deixe carregando por pelo menos 30 minutos com outro cabo e outro carregador. Depois tente reiniciar à força: no iPhone 8 e nos modelos mais novos, aperte e solte o volume para cima, aperte e solte o volume para baixo e segure o botão lateral até aparecer a maçã.",
+          "Se nada aparecer, se o aparelho esquentar parado ou se ele tiver caído ou molhado, pare de tentar carregar e leve para avaliação."
+        ]
+      },
+      {
+        title: "Tela, bateria ou Face ID: o que muda em cada reparo",
+        paragraphs: [
+          "Na tela, existem opções de peça com qualidades diferentes, e vale perguntar qual será usada antes de aprovar. Na bateria, o sinal mais claro está em Ajustes > Bateria > Saúde da Bateria: abaixo de 80%, a Apple considera a bateria desgastada.",
+          "O Face ID é o caso mais delicado, porque o sensor é ligado à placa do próprio aparelho. Nem todo caso tem reparo, e só a avaliação mostra se o seu tem."
+        ]
+      }
+    ],
+    links: [
+      {
+        to: "/blog/iphone-11-nao-liga-salvador",
+        label: "iPhone 11 não liga"
+      },
+      {
+        to: "/blog/iphone-13-nao-liga-salvador",
+        label: "iPhone 13 não liga"
+      },
+      {
+        to: "/blog/iphone-11-tela-quebrada-troca-salvador",
+        label: "Tela quebrada do iPhone 11"
+      },
+      {
+        to: "/blog/iphone-13-troca-de-tela-salvador",
+        label: "Troca de tela do iPhone 13"
+      },
+      {
+        to: "/blog/iphone-12-nao-carrega-salvador",
+        label: "iPhone 12 não carrega"
+      },
+      {
+        to: "/blog/iphone-11-face-id-nao-funciona-salvador",
+        label: "Face ID do iPhone 11 não funciona"
+      },
+      {
+        to: "/troca-de-bateria",
+        label: "Troca de bateria"
+      },
+      {
+        to: "/troca-de-tela",
+        label: "Troca de tela"
+      }
+    ],
     faqs: [
-      { question: "Vocês reparam Face ID que parou de funcionar?", answer: "Sim! Somos especialistas no conserto do módulo TrueDepth e Face ID, restaurando a leitura facial do seu iPhone na maioria dos casos sem perder a biometria original." },
-      { question: "A bateria instalada exibe a saúde nos ajustes?", answer: "Sim. Realizamos o transplante do flex da bateria original para a bateria nova para garantir que a saúde marque 100% nas configurações." },
-      { question: "O conserto de placa do iPhone apaga meus dados?", answer: "O reparo de placa geralmente não afeta a memória, então os dados costumam permanecer intactos, mas é sempre altamente recomendável ter um backup atualizado." }
+      {
+        question: "Vocês reparam Face ID que parou de funcionar?",
+        answer: "Avaliamos, sim. Alguns casos têm reparo e outros não, porque o sensor é vinculado à placa do aparelho. A avaliação é gratuita e o resultado é informado antes de qualquer serviço."
+      },
+      {
+        question: "O conserto do iPhone apaga meus dados?",
+        answer: "Trocas de tela, bateria e conector não mexem na memória. No reparo de placa os dados costumam ser mantidos, mas não há como garantir, então faça backup se o aparelho ainda ligar."
+      },
+      {
+        question: "O conserto de iPhone tem garantia?",
+        answer: "Sim. Todos os serviços da Reparo Avançado têm 90 dias de garantia."
+      },
+      {
+        question: "Onde fica a loja?",
+        answer: "Na R. Abelardo Andrade de Carvalho, 8, Boca do Rio, em Salvador. Para outros bairros, consulte pelo WhatsApp a disponibilidade de coleta e entrega do aparelho."
+      }
     ]
   },
-
-
-
-
-
-
-
-
   "troca-de-tela": {
     slug: "troca-de-tela",
     title: "Troca de Tela de Celular em Salvador | Reparo Avançado",
@@ -74,31 +145,98 @@ export const servicosConsolidados: Record<string, ServicoConsolidadoData> = {
   },
   "troca-de-bateria": {
     slug: "troca-de-bateria",
-    title: "Troca de Bateria de Celular em Salvador | Reparo Avançado",
-    h1: "Troca de Bateria de Celular",
-    metaDescription: "Bateria descarregando rápido ou desligando sozinha? Troca de bateria para iPhone, Samsung e Xiaomi com saúde 100% sem mensagens de erro.",
-    description: "A bateria do aparelho perde capacidade com o tempo, descarregando mais rápido. Nós realizamos a troca de bateria iphone, utilizando células de alta qualidade, bem como a troca de bateria samsung, para devolver a autonomia máxima que você precisa no dia a dia.",
-    supportedBrands: ["iPhone (Apple)", "Samsung Galaxy", "Xiaomi (Redmi/Poco)", "Motorola", "Realme", "Notebooks (Dell, HP, Apple, etc.)"],
-    problems: [
-      "Bateria descarregando muito rápido em poucas horas",
-      "Celular desliga sozinho mesmo marcando carga (ex: 20% ou 30%)",
-      "Aparelho esquenta excessivamente durante o uso ou carregamento",
-      "Bateria estufada pressionando a tela ou a tampa traseira"
+    title: "Troca de Bateria de iPhone e Celular em Salvador",
+    h1: "Troca de Bateria de iPhone e Celular em Salvador",
+    metaDescription: "Troca de bateria de iPhone, Samsung, Xiaomi e Motorola em Salvador. Veja os sinais de desgaste. Avaliação grátis e 90 dias de garantia na Boca do Rio.",
+    description: "A Reparo Avançado faz troca de bateria de iPhone, Samsung, Xiaomi, Motorola e Realme em Salvador, na loja da Boca do Rio. Antes da troca, o técnico confere se o problema é mesmo a bateria. A avaliação é gratuita e o serviço tem 90 dias de garantia.",
+    supportedBrands: [
+      "iPhone (Apple)",
+      "Samsung Galaxy",
+      "Xiaomi (Redmi/Poco)",
+      "Motorola",
+      "Realme",
+      "Tablets",
+      "Notebooks"
     ],
-    solution: "Instalamos baterias de alta performance com ciclos e capacidade equivalentes aos padrões originais. Para iPhones, realizamos a reprogramação do chip da bateria para evitar a mensagem de 'Peça Desconhecida' e exibir 100% de saúde no iOS.",
+    problems: [
+      "Bateria que acaba em poucas horas de uso",
+      "Celular que desliga sozinho ainda marcando 20% ou 30%",
+      "Porcentagem que cai ou sobe de repente",
+      "Aparelho esquentando no uso leve ou no carregamento",
+      "Bateria estufada, levantando a tela ou a tampa traseira"
+    ],
+    solution: "Nem toda descarga rápida é bateria. Aplicativo em segundo plano, conector de carga com defeito e consumo anormal na placa dão o mesmo sintoma. Por isso o aparelho é testado primeiro, e a troca só é indicada quando a bateria é a causa.",
+    sections: [
+      {
+        title: "Como saber se a bateria do iPhone precisa ser trocada",
+        paragraphs: [
+          "Abra Ajustes > Bateria > Saúde da Bateria. Quando a capacidade máxima está abaixo de 80%, a Apple considera a bateria desgastada, e a troca costuma resolver a queda de autonomia.",
+          "Se a saúde está alta e mesmo assim a carga some rápido, veja na mesma tela quais aplicativos mais consomem. Se nenhum se destacar, vale uma avaliação."
+        ]
+      },
+      {
+        title: "E no Samsung, Xiaomi e Motorola?",
+        paragraphs: [
+          "Muitos Android não mostram a saúde da bateria de forma clara. Nesses aparelhos, os sinais são desligar com carga, porcentagem que pula e tampa traseira levantando."
+        ]
+      },
+      {
+        title: "Bateria estufada: pare de usar",
+        paragraphs: [
+          "Se a tela ou a tampa estiver levantando, não carregue, não aperte e não fure o aparelho. A bateria estufada pode vazar ou pegar fogo. Desligue e leve para avaliação."
+        ]
+      }
+    ],
+    links: [
+      {
+        to: "/blog/iphone-11-bateria-descarregando-rapido-salvador",
+        label: "Bateria do iPhone 11"
+      },
+      {
+        to: "/blog/iphone-12-bateria-acabando-rapido-salvador",
+        label: "Bateria do iPhone 12"
+      },
+      {
+        to: "/blog/iphone-13-bateria-durando-pouco-salvador",
+        label: "Bateria do iPhone 13"
+      },
+      {
+        to: "/blog/iphone-14-bateria-quando-trocar-salvador",
+        label: "Bateria do iPhone 14"
+      },
+      {
+        to: "/blog/iphone-xr-bateria-fraca-salvador",
+        label: "Bateria do iPhone XR"
+      },
+      {
+        to: "/blog/galaxy-a54-bateria-acabando-rapido-salvador",
+        label: "Bateria do Galaxy A54"
+      },
+      {
+        to: "/blog/redmi-note-11-bateria-acabando-rapido-salvador",
+        label: "Bateria do Redmi Note 11"
+      },
+      {
+        to: "/blog/moto-g54-bateria-acabando-rapido-salvador",
+        label: "Bateria do Moto G54"
+      }
+    ],
     faqs: [
-      { question: "A saúde da bateria aparece em 100% depois da troca?", answer: "Fazemos o transplante do flex da bateria original para a nova, para que a saúde seja exibida corretamente nos ajustes do iPhone." },
       {
-        question: "A bateria nova vai exibir 100% de saúde sem mensagens de erro?",
-        answer: "Sim! Na Reparo Avançado, utilizamos programadores dedicados para transferir e reprogramar o controlador da bateria original, garantindo que o sistema reconheça a nova bateria com 100% de integridade e sem alertas."
+        question: "Depois da troca, o iPhone mostra a saúde da bateria em 100%?",
+        answer: "Depende do modelo e do tipo de bateria usada. Em alguns iPhones, o sistema pode mostrar um aviso de peça depois da troca. Pergunte no orçamento como fica no seu modelo."
       },
       {
-        question: "Quanto tempo dura o serviço de troca de bateria?",
-        answer: "Realizamos a substituição da bateria em aproximadamente 40 minutos em nossa loja física na Boca do Rio."
+        question: "Quanto tempo leva a troca de bateria?",
+        answer: "Depende do modelo e de a peça estar disponível. O prazo é informado junto com o orçamento."
       },
       {
-        question: "O que acontece se eu não trocar uma bateria estufada?",
-        answer: "Uma bateria estufada representa um risco de segurança (pode inflamar) e exerce pressão interna que pode trincar a tela ou danificar componentes internos preciosos."
+        question: "A troca de bateria apaga meus dados?",
+        answer: "Não. A troca não mexe na memória do aparelho. Mesmo assim, ter um backup atualizado é sempre recomendado."
+      },
+      {
+        question: "A bateria nova tem garantia?",
+        answer: "Sim. O serviço tem 90 dias de garantia."
       }
     ]
   },
@@ -136,28 +274,94 @@ export const servicosConsolidados: Record<string, ServicoConsolidadoData> = {
     title: "Conserto de Celular em Salvador: Tela, Bateria e Placa",
     h1: "Conserto de Celular em Salvador",
     metaDescription: "Conserto de celular em Salvador: troca de tela, bateria, conector de carga, câmera, áudio e placa. Avaliação gratuita e 90 dias de garantia na Boca do Rio.",
-    description: "Oferecemos uma gama completa de soluções de conserto para celulares de todas as marcas. De problemas simples a falhas mecânicas ou de sistema complexas, cuidamos do seu aparelho com rapidez.",
-    supportedBrands: ["iPhone (Apple)", "Samsung Galaxy", "Xiaomi (Redmi/Poco)", "Motorola", "Realme"],
-    problems: [
-      "Câmeras embaçadas, trêmulas, com manchas ou sem foco",
-      "Problemas com áudio (alto-falante baixo, som fanhoso ou microfone ruim)",
-      "Botões físicos (Power, Volume) travados ou sem resposta",
-      "Falhas em sensores biométricos (Touch ID, Face ID e leitores sob a tela)",
-      "Erros de sistema operacional, travamentos e lentidões frequentes"
+    description: "A Reparo Avançado é uma assistência técnica de celular em Salvador, com loja na Boca do Rio. Consertamos iPhone, Samsung, Xiaomi, Motorola e Realme: tela, bateria, conector de carga, câmera, áudio, botões e placa. A avaliação é gratuita e os serviços têm 90 dias de garantia.",
+    supportedBrands: [
+      "iPhone (Apple)",
+      "Samsung Galaxy",
+      "Xiaomi (Redmi/Poco)",
+      "Motorola",
+      "Realme"
     ],
-    solution: "Utilizamos peças de reposição premium com encaixe e funcionamento de fábrica. Todos os conserto são acompanhados de testes rigorosos em nosso check-up profissional pós-serviço.",
+    problems: [
+      "Celular que desligou do nada e não liga mais",
+      "Aparelho reiniciando sozinho ou travado no logo",
+      "Tela quebrada, manchada ou clicando sozinha",
+      "Não carrega ou avisa umidade no conector",
+      "Câmera embaçada, tremendo ou sem foco",
+      "Alto-falante baixo, microfone mudo ou botão afundado"
+    ],
+    solution: "O atendimento começa pela avaliação: o técnico testa o aparelho, identifica a causa e passa o orçamento. Você só faz o serviço se concordar. Não é preciso agendar, e quem prefere pode adiantar o caso pelo WhatsApp informando o modelo e o defeito.",
+    sections: [
+      {
+        title: "Como funciona o conserto na loja",
+        paragraphs: [
+          "Você leva o aparelho até a R. Abelardo Andrade de Carvalho, 8, na Boca do Rio, de segunda a sexta das 8h às 18h ou sábado das 8h às 17h. Se mora em outro bairro, consulte pelo WhatsApp a disponibilidade de coleta e entrega.",
+          "Depois da avaliação, você recebe o orçamento com o que precisa ser trocado ou reparado. Se não quiser seguir, retira o aparelho sem pagar pela avaliação."
+        ]
+      },
+      {
+        title: "Vale a pena consertar ou comprar outro?",
+        paragraphs: [
+          "Um bom critério é comparar o orçamento com o preço de um aparelho equivalente. Tela, bateria e conector costumam compensar em aparelhos que ainda atendem bem. Quando há vários defeitos juntos ou dano grave na placa, vale pensar na troca, e isso é dito na avaliação."
+        ]
+      },
+      {
+        title: "O que fazer antes de levar o celular",
+        paragraphs: [
+          "Se ele ainda liga, faça backup das fotos e conversas. Se molhou, desligue e não tente carregar. Se a bateria estufou, não aperte nem carregue o aparelho."
+        ]
+      }
+    ],
+    links: [
+      {
+        to: "/conserto-de-iphone",
+        label: "Conserto de iPhone"
+      },
+      {
+        to: "/troca-de-tela",
+        label: "Troca de tela"
+      },
+      {
+        to: "/troca-de-bateria",
+        label: "Troca de bateria"
+      },
+      {
+        to: "/celular-nao-liga",
+        label: "Celular não liga"
+      },
+      {
+        to: "/celular-nao-carrega",
+        label: "Celular não carrega"
+      },
+      {
+        to: "/reparo-em-placa",
+        label: "Reparo de placa"
+      },
+      {
+        to: "/blog/galaxy-a15-nao-liga-salvador",
+        label: "Galaxy A15 não liga"
+      },
+      {
+        to: "/blog/redmi-note-12-nao-liga-salvador",
+        label: "Redmi Note 12 não liga"
+      }
+    ],
     faqs: [
       {
-        question: "Vocês consertam tablets e relógios inteligentes também?",
-        answer: "Sim! Além de smartphones, oferecemos assistência técnica focada para iPads, tablets Android."
+        question: "Vocês consertam tablet e notebook também?",
+        answer: "Sim, consertamos celular, tablet e notebook. Não consertamos relógio inteligente nem fone de ouvido."
       },
       {
-        question: "Qual o prazo de garantia oferecido nos consertos?",
-        answer: "Todos os nossos serviços de componentes físicos possuem garantia formal de 90 dias contra qualquer defeito de fabricação do componente instalado."
+        question: "Qual é a garantia do conserto?",
+        answer: "Todos os serviços têm 90 dias de garantia."
       },
       {
-        question: "Preciso agendar uma visita para consertar meu celular?",
-        answer: "Não é necessário. Você pode trazer seu aparelho diretamente à nossa loja física na Boca do Rio durante o horário comercial. O atendimento é feito por ordem de chegada."
+        question: "Preciso agendar para levar o celular?",
+        answer: "Não. O atendimento na loja da Boca do Rio é por ordem de chegada, no horário comercial."
+      },
+      {
+        question: "A avaliação é cobrada?",
+        answer: "Não. A avaliação é gratuita e o orçamento é passado antes de qualquer serviço."
       }
     ]
   },
@@ -279,28 +483,101 @@ export const servicosConsolidados: Record<string, ServicoConsolidadoData> = {
   "conserto-de-notebook": {
     slug: "conserto-de-notebook",
     title: "Conserto de Notebook em Salvador: SSD, Tela e Bateria",
-    metaDescription: "Conserto de notebook em Salvador: upgrade de SSD e RAM, carcaça, tela, teclado, bateria e manutenção preventiva. Avaliação gratuita e 90 dias de garantia.",
     h1: "Conserto de Notebook em Salvador",
-    description: "Serviço completo de manutenção de notebooks. De upgrades para deixar a máquina mais rápida até reparos avançados na placa-mãe. Se o seu notebook está esquentando muito, lento, ou se a carcaça/dobradiça quebrou, nós temos a solução adequada com garantia e segurança.",
-    supportedBrands: ["Dell", "Lenovo", "Acer", "Asus", "HP", "Samsung", "Apple (MacBook)", "Vaio"],
-    problems: [
-      "Notebook muito lento ou travando",
-      "Notebook não liga ou liga sem imagem (tela preta)",
-      "Notebook esquentando e desligando sozinho",
-      "Carcaça quebrada ou dobradiça estourada",
-      "Teclado falhando (teclas não respondem)",
-      "Bateria não segura carga",
-      "Tela trincada, com listras ou manchas"
+    metaDescription: "Conserto de notebook em Salvador: upgrade de SSD e RAM, carcaça, tela, teclado, bateria e manutenção preventiva. Avaliação gratuita e 90 dias de garantia.",
+    description: "A Reparo Avançado conserta notebook em Salvador, na loja da Boca do Rio: troca de tela, teclado e bateria, upgrade de SSD e memória, reparo de carcaça e dobradiça, limpeza interna e reparo de placa. A avaliação é gratuita e os serviços têm 90 dias de garantia.",
+    supportedBrands: [
+      "Dell",
+      "Lenovo",
+      "Acer",
+      "Asus",
+      "HP",
+      "Samsung",
+      "Apple (MacBook)",
+      "Vaio"
     ],
-    solution: "A Reparo Avançado utiliza componentes de primeira linha para realizar upgrades (HD para SSD, aumento de RAM) que dão sobrevida de anos ao equipamento. Realizamos também manutenção preventiva (limpeza interna e troca de pasta térmica) para evitar a queima do processador ou do chip de vídeo. Se você está enfrentando falhas no sistema, consulte nosso artigo sobre <a href='/blog/notebook-tela-azul-reiniciando-sozinho-o-que-fazer'>notebook com tela azul reiniciando sozinho</a> e veja também nosso atendimento de <a href='/informacoes/conserto-de-notebook-pituba'>conserto de notebook na Pituba</a>.",
+    problems: [
+      "Notebook lento ou travando",
+      "Não liga, ou liga e a tela fica preta",
+      "Não carrega mesmo ligado na tomada",
+      "Tela com listras, riscos, manchas ou piscando",
+      "Esquentando e desligando sozinho",
+      "Tela azul e reinício sozinho",
+      "Carcaça quebrada ou dobradiça solta",
+      "Teclado com teclas que não respondem"
+    ],
+    solution: "O notebook é testado antes do orçamento, porque sintomas parecidos têm custos bem diferentes. Uma tela com listras pode ser só o cabo que liga a tela à placa, e um notebook que não carrega pode estar com defeito na fonte, no conector, na bateria ou na placa.",
+    sections: [
+      {
+        title: "Notebook com listras ou risco na tela",
+        paragraphs: [
+          "Ligue o notebook em uma TV ou monitor pelo cabo HDMI. Se a imagem externa estiver normal, o defeito está na tela ou no cabo dela. Se as listras aparecerem também na TV, a suspeita passa para o chip de vídeo ou a placa.",
+          "Repare também se as listras mudam quando você mexe na tampa. Quando mudam, o cabo da tela ou a dobradiça costuma estar envolvido."
+        ]
+      },
+      {
+        title: "Notebook não carrega mesmo na tomada",
+        paragraphs: [
+          "Teste outra tomada e, se possível, outra fonte compatível com a mesma voltagem. Veja se o conector está frouxo ou se a luz de carga pisca. Se o notebook funciona na tomada mas a bateria não passa de 0%, a bateria é a principal suspeita."
+        ]
+      },
+      {
+        title: "Notebook lento: SSD, memória ou limpeza?",
+        paragraphs: [
+          "Se o notebook ainda usa HD, trocar por um SSD é o que mais reduz o tempo para ligar e abrir programas. Se ele trava com muitas abas abertas, pode faltar memória RAM. Se fica lento só depois de esquentar, o caso pede limpeza interna e troca da pasta térmica."
+        ]
+      }
+    ],
+    links: [
+      {
+        to: "/blog/tela-notebook-com-defeito-listras-piscando-sem-imagem",
+        label: "Tela do notebook com listras ou piscando"
+      },
+      {
+        to: "/blog/notebook-nao-carrega-bateria-carregador-conectado",
+        label: "Notebook não carrega"
+      },
+      {
+        to: "/blog/notebook-nao-liga-tela-preta-liga-mas-nao-mostra-nada",
+        label: "Notebook liga mas a tela fica preta"
+      },
+      {
+        to: "/blog/notebook-esquentando-desligando-sozinho",
+        label: "Notebook esquentando e desligando"
+      },
+      {
+        to: "/blog/notebook-tela-azul-reiniciando-sozinho-o-que-fazer",
+        label: "Notebook com tela azul"
+      },
+      {
+        to: "/blog/notebook-lento-quando-trocar-ssd-resolve",
+        label: "Notebook lento: quando o SSD resolve"
+      },
+      {
+        to: "/informacoes/conserto-de-notebook-boca-do-rio",
+        label: "Conserto de notebook na Boca do Rio"
+      },
+      {
+        to: "/informacoes/conserto-de-notebook-pituba",
+        label: "Conserto de notebook na Pituba"
+      }
+    ],
     faqs: [
       {
         question: "Meu notebook está muito lento. SSD resolve?",
-        answer: "Na imensa maioria das vezes, sim! A troca de um HD antigo por um SSD NVMe ou SATA aumenta a velocidade de inicialização e abertura de programas em até 10 vezes."
+        answer: "Na maioria dos notebooks que ainda usam HD, sim, a diferença é grande. Se ele já tem SSD, a lentidão costuma ter outra causa, como pouca memória ou aquecimento."
       },
       {
-        question: "Vocês reparam dobradiça de notebook?",
-        answer: "Sim. Fazemos a reconstrução ou troca das buchas e dobradiças danificadas, recuperando a estética e a funcionalidade de fechar e abrir a tela sem forçar os plásticos."
+        question: "Vocês consertam dobradiça de notebook?",
+        answer: "Sim, consertamos carcaça e dobradiça. A avaliação mostra se dá para reconstruir o ponto quebrado ou se é preciso trocar a peça."
+      },
+      {
+        question: "Trocar o HD por SSD apaga meus arquivos?",
+        answer: "Os arquivos ficam no HD antigo e podem ser copiados para o SSD se o HD estiver funcionando. Avise antes do serviço o que você precisa manter."
+      },
+      {
+        question: "O conserto de notebook tem garantia?",
+        answer: "Sim. Todos os serviços têm 90 dias de garantia."
       }
     ]
   }
@@ -317,5 +594,7 @@ export const servicesHubList = [
   { slug: "conserto-de-celular", name: "Conserto Geral", desc: "conserto de câmeras, áudio, botões e carcaça.", iconName: "Wrench" },
   { slug: "celular-nao-carrega", name: "Não Carrega", desc: "Troca e limpeza de conectores USB-C e Lightning.", iconName: "BatteryCharging" },
   { slug: "celular-nao-liga", name: "Não Liga", desc: "diagnóstico gratuito de falha elétrica e inicialização.", iconName: "Power" },
-  { slug: "celular-caiu-na-agua", name: "Caiu na Água", desc: "Banho químico ultrassônico imediato anti-oxidação.", iconName: "Droplet" }
+  { slug: "celular-caiu-na-agua", name: "Caiu na Água", desc: "Banho químico ultrassônico imediato anti-oxidação.", iconName: "Droplet" },
+  { slug: "conserto-de-tablet", name: "Conserto de Tablet", desc: "Tela, bateria, conector e placa de iPad e tablets Android.", iconName: "Tablet" },
+  { slug: "conserto-de-notebook", name: "Conserto de Notebook", desc: "Tela, teclado, bateria, SSD, memória, dobradiça e limpeza.", iconName: "Laptop" }
 ];
