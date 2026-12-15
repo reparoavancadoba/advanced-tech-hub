@@ -154,3 +154,25 @@ Para cada leitura (Desempenho > Resultados da pesquisa > filtrar por página, da
 - [ ] Inspeção de URL (amostra de 5 a 10 páginas novas): confirmar "URL está no Google".
 - [ ] Só afirmar efeito com pelo menos 10 cliques por grupo de páginas; abaixo disso, tratar como ruído.
 - [ ] Anotar mudanças externas na janela (feriado, atualização do Google, mudanças no site) antes de concluir.
+
+### 5.3 Lote 14: páginas de serviço (no ar em 15/12/2026, commit 9815c1a)
+
+Indexação pedida à mão pelo Paulo nas 7 páginas (registro de 15/12/2026).
+
+Linha de base: Search Console, 16/11 a 13/12/2026 (28 dias), antes da mudança.
+
+| Página | Cliques | Impressões | Posição | O que mudou |
+|---|---|---|---|---|
+| /celular-nao-liga | sem dados | sem dados | sem dados | redirecionava para /servicos desde 08/10; corrigida |
+| /celular-nao-carrega | sem dados | sem dados | sem dados | redirecionava para /servicos desde 08/10; corrigida |
+| /conserto-de-iphone | 0 | 77 | 18,1 | título, H1, texto, FAQ e links |
+| /troca-de-bateria | 1 | 97 | 9,3 | título, H1, texto, FAQ e links |
+| /conserto-de-celular | 0 | 96 | 13,7 | texto, FAQ e links |
+| /conserto-de-notebook | 0 | 82 | 33,4 | texto, FAQ e links |
+| /servicos | 0 | 45 | 12,3 | links para iPhone, tablet e notebook |
+
+"Sem dados" = a página não apareceu na lista de páginas do Search Console no período.
+
+**Medições:**
+- **30/12/2026:** só ver se /celular-nao-liga e /celular-nao-carrega começaram a ter impressões.
+- **15/01/2027:** leitura final, 16/12 a 12/01 (28 dias) contra a linha de base acima. Olhar impressões, cliques e posição das 7 páginas. Natal e Ano Novo caem na janela: comparar também com o site inteiro no mesmo período. Com menos de 10 cliques de diferença, não afirmar efeito em cliques.
