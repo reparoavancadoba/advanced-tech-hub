@@ -176,3 +176,23 @@ Linha de base: Search Console, 16/11 a 13/12/2026 (28 dias), antes da mudança.
 **Medições:**
 - **30/12/2026:** só ver se /celular-nao-liga e /celular-nao-carrega começaram a ter impressões.
 - **15/01/2027:** leitura final, 16/12 a 12/01 (28 dias) contra a linha de base acima. Olhar impressões, cliques e posição das 7 páginas. Natal e Ano Novo caem na janela: comparar também com o site inteiro no mesmo período. Com menos de 10 cliques de diferença, não afirmar efeito em cliques.
+
+### 5.4 Prévia das Correções (lida em 15/12/2026, dados até 13/12)
+
+Leitura antecipada, só para acompanhar. Não é a medição oficial (16/12, com leitura a partir de 18/12). Janelas iguais de 11 dias: depois = 03/12 a 13/12; antes = 22/11 a 02/12. Indexação manual terminou em 09/12, então parte da janela "depois" ainda pode ter mostrado o título antigo.
+
+| Post | Cliques antes → depois | Impressões antes → depois | Posição antes → depois |
+|---|---|---|---|
+| camera-iphone-12-tremendo | 2 → 3 | 542 → 597 | 7,1 → 7,6 |
+| iphone-cameras-borrada-nao-abre-app | 0 → 0 | 315 → 248 | 9,7 → 9,4 |
+| modo-de-manutencao-samsung-o-que-e | 1 → 0 | 529 → 425 | 8,9 → 9,6 |
+| Os 3 juntos | 3 → 3 | 1.386 → 1.270 | n/a |
+| Site inteiro | 234 → 287 | 52,4 mil → 66,3 mil | 7,9 → 7,9 |
+
+**Leitura:** os 3 posts juntos ficaram parados (cliques iguais, impressões -8%) enquanto o site cresceu (cliques +23%, impressões +26%). Com 3 cliques, é ruído: não dá para atribuir nada ao título (regra: efeito só com 10 ou mais cliques de diferença).
+
+**Observações:**
+- iphone-cameras-borrada: perdeu impressões da busca "câmera do iphone tremendo e sem foco" (12 → 1), que é assunto do post camera-iphone-12-tremendo. Esperado depois da mudança de título.
+- modo-de-manutencao-samsung: a busca é informativa (como ativar uma função), com pouco potencial de cliente. Não priorizar.
+
+**Decisão:** não mexer nos 3 posts até a leitura oficial de 18/12 (janelas 03/12 a 16/12 contra 19/11 a 02/12).
