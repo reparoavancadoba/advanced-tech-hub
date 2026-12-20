@@ -213,3 +213,4 @@ Indexacao manual (maximo 11 por dia, o Paulo faz na mao):
 - Dia 22/12 (3 URLs): celular-carrega-mas-nao-liga-causas; garantia-de-conserto-de-celular-o-que-perguntar; samsung-nao-reconhece-cartao-sd-armazenamento.
 - Cada URL e https://site.reparoavancado.com.br/blog/<slug>. As 3 de 10/12 que o Paulo ja indexou podem ser puladas.
 - Leitura do efeito: 05/01/2027 (14 dias), janelas iguais, so vale com 10+ cliques de diferenca.
+- Registro de 20/12/2026: o Paulo indexou 10 das 11 URLs do dia 21/12 (todas menos conserto-placa-mae-iphone-curto). Data de indexacao para a leitura: 20/12/2026. Pendentes: conserto-placa-mae-iphone-curto, celular-carrega-mas-nao-liga-causas, garantia-de-conserto-de-celular-o-que-perguntar, samsung-nao-reconhece-cartao-sd-armazenamento (proximo lote de indexacao).
