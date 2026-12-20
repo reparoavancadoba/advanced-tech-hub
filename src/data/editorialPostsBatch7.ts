@@ -65,7 +65,7 @@ export const editorialPostsBatch7: BlogPost[] = [
   },
   {
     slug: "celular-nao-liga-causas",
-    title: "Por Que o Celular Não Liga? Causas e Como Testar",
+    title: "Celular Não Liga? Causas e Como Testar | Salvador",
     h1: "Celular não liga? Entenda as principais causas antes de concluir que perdeu o aparelho",
     metaDescription: "Celular não liga? Veja a diferença entre tela preta, bateria descarregada e falha de placa e o que testar antes de levar. Avaliação grátis em Salvador.",
     category: "conserto",

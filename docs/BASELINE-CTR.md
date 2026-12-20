@@ -196,3 +196,20 @@ Leitura antecipada, só para acompanhar. Não é a medição oficial (16/12, com
 - modo-de-manutencao-samsung: a busca é informativa (como ativar uma função), com pouco potencial de cliente. Não priorizar.
 
 **Decisão:** não mexer nos 3 posts até a leitura oficial de 18/12 (janelas 03/12 a 16/12 contra 19/11 a 02/12).
+
+### 5.5 Leitura de 20/12/2026 e plano de indexacao manual
+
+Janelas iguais de 16 dias: A = 03/12 a 18/12, B = 17/11 a 02/12 (numeros brutos, Search Console conta /u/1/).
+- Site: cliques 305 para 395 (+30%), impressoes 67.723 para 95.996 (+42%).
+- tela-celular-clicando-sozinha-toque-fantasma-causas (Lote 13): cliques 3 para 14, impressoes 814 para 5.160. O titulo novo funcionou.
+- Estaveis ou em queda de cliques com impressao alta (so observar): iphone-desligou (31 para 11), celular-apagou (20 para 18), celular-xiaomi-nao-liga (20 para 17).
+- Subiram: xiaomi-desligou (8 para 23), xiaomi-poco-reiniciando (6 para 14), xiaomi-atualizacao-miui-travou-nao-liga (0 para 13), moto-g22-reiniciando (0 para 13).
+- Impressao alta e clique quase zero: celular-carrega-mas-nao-liga-causas (2.911 impr, 3 cliques), celular-nao-liga-causas (2.143, 2), celular-liga-mas-a-tela-nao-acende (2.065, 4), celular-tela-preta-mas-funciona-salvador (1.479, 2), xiaomi-nao-liga-e-nao-carrega (1.664, 2), por-que-iphone-13-esquenta-muito (1.152, 2), iphone-11-nao-carrega-conector-ou-bateria (645, 0).
+
+Decisao: so celular-nao-liga-causas foi alterado (titulo ganhou "Salvador" e a pergunta direta). Os demais ficam quietos porque estao dentro de janela de medicao aberta (Lotes 11, 13 e 14) ou congelados. Posicao media dos posts acima: 7,3 a 8,2, ou seja, o problema e o trecho do resultado, nao a posicao. Reavaliar em 23/12 e 05/01.
+
+Indexacao manual (maximo 11 por dia, o Paulo faz na mao):
+- Dia 21/12 (11 URLs): celular-nao-liga-causas; iphone-11-nao-carrega-conector-ou-bateria; por-que-iphone-13-esquenta-muito; loja-realme-poco-salvador-pecas; iphone-15-nao-carrega-usb-c; iphone-14-pro-max-conserto-salvador; assistencia-tecnica-iphone-salvador-especializada; face-id-parou-de-funcionar; camera-iphone-tremula-manchas-salvador; iphone-descarregando-rapido-calor-salvador; conserto-placa-mae-iphone-curto.
+- Dia 22/12 (3 URLs): celular-carrega-mas-nao-liga-causas; garantia-de-conserto-de-celular-o-que-perguntar; samsung-nao-reconhece-cartao-sd-armazenamento.
+- Cada URL e https://site.reparoavancado.com.br/blog/<slug>. As 3 de 10/12 que o Paulo ja indexou podem ser puladas.
+- Leitura do efeito: 05/01/2027 (14 dias), janelas iguais, so vale com 10+ cliques de diferenca.
