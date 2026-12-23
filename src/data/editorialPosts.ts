@@ -1082,9 +1082,9 @@ Oferecemos orçamento gratuito e diagnóstico técnico para o seu aparelho, com 
   // ═══════════════════════════════════════════
   {
     slug: "troca-de-tela-celular-salvador-original",
-    title: "Troca de Tela de Celular em Salvador: Rápido e com Garantia",
+    title: "Troca de Tela em Salvador: Original ou Primeira Linha?",
     h1: "Troca de Tela de Celular em Salvador: Qual a Diferença entre Original, Incell e Primeira Linha?",
-    metaDescription: "Precisa trocar a tela do celular em Salvador? Especialistas em peças premium com instalação rápida. Consulte as opções e faça um orçamento gratuito!",
+    metaDescription: "Precisa trocar a tela do celular em Salvador? Veja as opções de tela, o que muda no valor e peça avaliação grátis na Boca do Rio. 90 dias de garantia.",
     category: "outros" as Category,
     brand: "Diversas",
     model: "Smartphones",
@@ -1306,7 +1306,7 @@ Oferecemos orçamento gratuito e diagnóstico técnico para o seu aparelho, com 
     slug: "assistencia-tecnica-iphone-salvador-especializada",
     title: "Assistência Técnica iPhone Salvador? Diagnóstico em Salvador",
     h1: "Assistência Técnica Especializada em iPhone em Salvador: Do Vidro à Placa",
-    metaDescription: "Conserto de iPhone em Salvador com ferramentas profissionais e peças Premium. Troca de bateria (sem erro de peça), tela original, Face ID e reparo em.",
+    metaDescription: "Conserto de iPhone em Salvador: tela, bateria, Face ID, câmera e placa. Avaliação grátis na Boca do Rio e 90 dias de garantia.",
     category: "iphone" as Category,
     brand: "Apple",
     model: "iPhone",
@@ -1933,7 +1933,7 @@ Oferecemos orçamento gratuito e diagnóstico técnico para o seu aparelho, com 
       "Concentração das autorizadas apenas em grandes shoppings (Salvador Shopping, Salvador Norte)",
       "Mercado informal de 'técnicos de fundo de quintal' que geram desconfiança"
     ],
-    solution: `Se você mora ou trabalha na **Pituba**, **Imbuí** ou **Costa Azul**, temos uma excelente notícia: a Reparo Avançado está na **Boca do Rio**, literalmente a 5 minutos de carro de qualquer um desses bairros.\n\nNão importa se é um iPhone com a tela destruída, um Samsung com a bateria estufando ou um Xiaomi que apagou do nada, nosso laboratório completo resolve tudo sem terceirizar:\n\n**Pituba → Boca do Rio:** 5 minutos pela Av. Octávio Mangabeira\n**Imbuí → Boca do Rio:** 4 minutos pela Av. Jorge Amado\n**Costa Azul → Boca do Rio:** 3 minutos pela Rua Arthur Azevedo Machado\n\n[DICA]\nVocê não precisa sair do conforto do seu bairro para ter um orçamento. Mande uma foto do defeito pelo WhatsApp que respondemos em minutos com o preço estimado. Só venha à loja quando estiver decidido!\n[/DICA]\n\nNossa missão é ser o laboratório de referência da Orla de Salvador, oferecendo o que antes só existia em grandes centros técnicos. ${LOCAL_SEO}`,
+    solution: `Se você mora ou trabalha na **Pituba**, **Imbuí** ou **Costa Azul**, temos uma excelente notícia: a Reparo Avançado está na **Boca do Rio**, literalmente a 5 minutos de carro de qualquer um desses bairros.\n\nNão importa se é um iPhone com a tela destruída, um Samsung com a bateria estufando ou um Xiaomi que apagou do nada, nosso laboratório completo resolve tudo sem terceirizar:\n\n**Pituba → Boca do Rio:** 5 minutos pela Av. Octávio Mangabeira\n**Imbuí → Boca do Rio:** 4 minutos pela Av. Jorge Amado\n**Costa Azul → Boca do Rio:** 3 minutos pela Rua Arthur Azevedo Machado\n\n[DICA]\nVocê não precisa sair do conforto do seu bairro para ter um orçamento. Mande uma foto do defeito pelo WhatsApp que respondemos pelo WhatsApp com a orientação de valor, que só fica definida após a avaliação. Só venha à loja quando estiver decidido!\n[/DICA]\n\nNossa missão é ser o laboratório de referência da Orla de Salvador, oferecendo o que antes só existia em grandes centros técnicos. ${LOCAL_SEO}`,
     whenToSeek: "Sempre que precisar de conserto rápido e profissional sem perder o dia inteiro em fila de shopping. A maioria dos nossos serviços é entregue no mesmo dia.",
     costInfo: `Nossos preços são justos e transparentes, sem surpresas. A localização na Boca do Rio nos permite manter custos operacionais menores que shoppings e repassar a economia para você. ${CTA_TEXT}.`,
     faq: [

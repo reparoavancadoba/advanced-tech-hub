@@ -36,7 +36,7 @@ const ProgrammaticSEO = () => {
 
   const introTexts = [
     `A Reparo Avançado é a escolha número um para moradores de ${bairro.name} que buscam excelência e rapidez. Nossa equipe técnica está estrategicamente posicionada para atender a região de ${bairro.name} no menor tempo possível, resolvendo problemas de ${servico.shortName.toLowerCase()} com precisão.`,
-    `Se o seu aparelho quebrou e você está em ${bairro.name}, não precisa se preocupar com deslocamentos longos ou assistências amadoras. Oferecemos o serviço focado de ${servico.shortName.toLowerCase()} com peças de alta qualidade, garantindo que seu dispositivo volte a funcionar como novo.`,
+    `Se o seu aparelho quebrou e você está em ${bairro.name}, não precisa se preocupar com deslocamentos longos ou assistências amadoras. Oferecemos o serviço focado de ${servico.shortName.toLowerCase()} com avaliação grátis e garantia de 90 dias.`,
     `Moradores e trabalhadores de ${bairro.name} contam com a experiência de quase uma década da Reparo Avançado. Quando o assunto é ${servico.shortName.toLowerCase()}, nossa agilidade, transparência no orçamento e laboratório de ponta fazem toda a diferença para a região.`
   ];
 

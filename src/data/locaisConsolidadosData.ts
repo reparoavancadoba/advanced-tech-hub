@@ -56,7 +56,7 @@ export const locaisConsolidados: Record<string, LocalConsolidadoData> = {
     description: "Seja qual for o problema, a nossa assistência técnica celular atende toda a capital. Se você está buscando conserto de celular perto de mim em Salvador, temos o laboratório mais completo para reparos complexos na Boca do Rio.",
     access: "Com sede estrategicamente localizada na Boca do Rio, recebemos clientes de diversos pontos da capital baiana via orla (Av. Octávio Mangabeira), Av. Paralela e Magalhães Neto. A localização centralizada facilita o acesso tanto para quem vem da orla norte quanto do centro financeiro.",
     distance: "Oferecemos coleta e entrega via motoboy para toda Salvador, ou atendimento presencial com estacionamento fácil no local.",
-    topServices: "Os serviços mais buscados por nossa clientela de Salvador incluem a troca de vidro e tela original (Apple e Samsung), além de reparos complexos em placas e diagnóstico de aparelhos que não ligam.",
+    topServices: "Os serviços mais buscados por nossa clientela de Salvador incluem a troca de vidro e de tela (Apple e Samsung), além de reparos complexos em placas e diagnóstico de aparelhos que não ligam.",
     schema: {
       ...baseSchema,
       name: "Reparo Avançado - Assistência Técnica em Salvador",
@@ -68,10 +68,10 @@ export const locaisConsolidados: Record<string, LocalConsolidadoData> = {
     slug: "boca-do-rio",
     path: "/assistencia-tecnica-boca-do-rio",
     name: "Boca do Rio",
-    title: "Conserto Celular Boca do Rio: Pronto em 1h com Garantia",
+    title: "Assistência Técnica na Boca do Rio: Avaliação Grátis",
     h1: "Assistência Técnica de Celular na Boca do Rio",
-    metaDescription: "Celular quebrou na Boca do Rio? Nossa equipe resolve! Conserto rápido de iPhone, Samsung e Xiaomi com peças de alta qualidade. Faça seu orçamento.",
-    description: "É na Boca do Rio que fica a base principal do laboratório da Reparo Avançado, contando com os melhores microscópios e equipamentos de microssoldagem.",
+    metaDescription: "Assistência técnica de celular, tablet e notebook na Boca do Rio, Salvador. R. Abelardo Andrade de Carvalho, 8. Avaliação grátis e 90 dias de garantia.",
+    description: "É na Boca do Rio que fica a base principal do laboratório da Reparo Avançado, contando com microscópios e equipamentos de microssoldagem.",
     access: "Chegar na nossa loja física é simples: estamos situados na Rua Abelardo Andrade de Carvalho, 8, pertinho da Orla da Boca do Rio e do antigo Clube do Bahia. Há vagas de estacionamento na própria rua para maior comodidade.",
     distance: "Se você mora na Boca do Rio, Imbuí, Costa Azul ou Patamares, nosso laboratório está a menos de 5 a 10 minutos da sua casa.",
     topServices: "Por sermos a assistência oficial do bairro, recebemos alto volume de iPhones que sofreram oxidação por maresia, aparelhos com bateria viciada e telas estilhaçadas. O banho químico preventivo e a substituição de baterias originais lideram a procura local.",
@@ -104,9 +104,9 @@ export const locaisConsolidados: Record<string, LocalConsolidadoData> = {
     slug: "imbui",
     path: "/assistencia-tecnica-imbui",
     name: "Imbuí",
-    title: "Conserto de Celular no Imbuí: Orçamento Rápido e Grátis",
+    title: "Celular Quebrado no Imbuí? Avaliação Grátis em Salvador",
     h1: "Assistência Técnica de Celular no Imbuí",
-    metaDescription: "Celular quebrou no Imbuí? Nossa assistência resolve na hora! Troca de tela e bateria para iPhone e Android com garantia. Solicite seu orçamento gratuito.",
+    metaDescription: "Celular quebrou no Imbuí? Troca de tela e bateria de iPhone e Android, com avaliação grátis na Boca do Rio e 90 dias de garantia. Peça no WhatsApp.",
     description: "Soluções completas e honestas em conserto de smartphones para o bairro do Imbuí e regiões conectadas, com orçamentos práticos fornecidos diretamente via WhatsApp.",
     access: "Nossos clientes do Imbuí têm a rota mais fácil: basta descer a Avenida Jorge Amado até o final, cruzar a orla e chegar na Boca do Rio. Não é preciso pegar a Paralela caso queira fugir do engarrafamento, tornando o acesso extremamente direto.",
     distance: "O percurso de carro saindo da praça principal do Imbuí até nosso laboratório dura em média apenas 5 a 10 minutos, sem retenções.",
@@ -122,9 +122,9 @@ export const locaisConsolidados: Record<string, LocalConsolidadoData> = {
     slug: "brotas",
     path: "/assistencia-tecnica-brotas",
     name: "Brotas",
-    title: "Conserto Celular Brotas: Reparo Rápido e Peças Premium",
+    title: "Conserto de Celular em Brotas: Tela, Bateria e Placa",
     h1: "Assistência Técnica de Celular em Brotas",
-    metaDescription: "Assistência técnica de celulares em Brotas. Consertamos a placa, trocamos tela e bateria do seu iPhone ou Xiaomi. Serviço rápido com garantia. Orçamento já!",
+    metaDescription: "Assistência técnica de celular para quem mora em Brotas: tela, bateria e placa de iPhone, Samsung e Xiaomi. Avaliação grátis e 90 dias de garantia.",
     description: "Atendimento especializado abrangendo a região central de Brotas, focado em entregar diagnósticos precisos em bancada com técnicos qualificados.",
     access: "Acesso descomplicado descendo a Av. Mário Leal Ferreira (Bonocô) ou pegando a Vasco da Gama sentido Lucaia/Orla. Após alcançar a orla marítima, seguir para a Boca do Rio é linha reta sem labirintos.",
     distance: "Trajeto médio de 15 a 20 minutos de Brotas até nossa assistência, uma viagem rápida considerando vias de fluxo contínuo como a Bonocô ou a Av. ACM.",
@@ -161,12 +161,12 @@ import { macroRegioes } from "./locaisData";
 export const listLocaisConsolidados = Object.values(locaisConsolidados);
 
 macroRegioes.forEach(macro => {
-  let metaDesc = `Precisando consertar celular na região da ${macro.name}, Salvador? A Reparo Avançado oferece diagnóstico grátis e conserto na hora.`;
+  let metaDesc = `Precisando consertar celular na região da ${macro.name}, Salvador? A Reparo Avançado oferece avaliação grátis e orçamento antes do serviço.`;
   let titleStr = `Assistência Técnica de Celular na ${macro.name} | Reparo Avançado`;
   
   if (macro.slug === 'boca-do-rio-e-orla') {
       titleStr = `Assistência Técnica de Celular na Boca do Rio e Orla`;
-      metaDesc = `Conserto de celular na Boca do Rio e Orla: troca de tela, bateria e placa no mesmo dia. Loja física na R. Abelardo Andrade de Carvalho, 8. Orçamento grátis.`;
+      metaDesc = `Conserto de celular na Boca do Rio e Orla: tela, bateria e placa. Loja na R. Abelardo Andrade de Carvalho, 8. Avaliação grátis e 90 dias de garantia.`;
   }
   if (macro.slug === 'centro-e-sul') {
       titleStr = 'Assistência Técnica Centro e Sul Salvador | Reparo Avançado';

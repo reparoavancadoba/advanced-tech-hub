@@ -28,10 +28,10 @@ const servicePaths: Record<string, string> = {
 };
 
 const servicesList = [
-  { slug: "troca-de-tela", name: "Troca de Tela", desc: "Display premium com cores vibrantes e touch responsivo. Qualidade de padrão de fábrica." },
+  { slug: "troca-de-tela", name: "Troca de Tela", desc: "Troca de tela com opções para cada modelo e avaliação grátis." },
   { slug: "troca-de-bateria", name: "Troca de Bateria", desc: "Saúde 100% de volta com baterias de alta performance e garantia." },
   { slug: "reparo-de-placa", name: "Reparo de Placa", desc: "Microeletrônica avançada. Recuperamos circuitos internos condenadas por outras oficinas." },
-  { slug: "conector-de-carga", name: "Conector de Carga", desc: "Carregamento eficiente restaurado com peças premium." },
+  { slug: "conector-de-carga", name: "Conector de Carga", desc: "Troca do conector de carga, com avaliação grátis e garantia de 90 dias." },
   { slug: "troca-de-microfone", name: "Microfone", desc: "Qualidade de áudio restaurada para ligações e gravações perfeitas." },
   { slug: "alto-falante-audio", name: "Alto-falante", desc: "Som alto e cristalino de volta ao seu aparelho." },
   { slug: "cameras", name: "Câmeras", desc: "Frontal e traseira com componentes de alta resolução." },
@@ -51,7 +51,7 @@ const DetailedServicesSection = () => {
           Todos os <span className="text-gradient">Serviços</span>
         </h2>
         <p className="text-muted-foreground text-center mb-12 max-w-2xl mx-auto">
-          Somos profissionais em todos os tipos de reparo. Peças premium, garantia em todos os serviços e atendimento rápido na Boca do Rio, Salvador.
+          Somos profissionais em todos os tipos de reparo. Garantia de 90 dias em todos os serviços e atendimento na Boca do Rio, Salvador.
         </p>
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
           {servicesList.map((service) => {

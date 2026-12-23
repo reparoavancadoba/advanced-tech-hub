@@ -2,7 +2,7 @@ import { Shield, Award, Users, BadgeCheck } from "lucide-react";
 
 const badges = [
   { icon: Award, label: "Desde 2018" },
-  { icon: Shield, label: "Peças Premium" },
+  { icon: Shield, label: "Avaliação Grátis" },
   { icon: Users, label: "profissionais qualificados" },
   { icon: BadgeCheck, label: "Garantia em todos os serviços" },
 ];

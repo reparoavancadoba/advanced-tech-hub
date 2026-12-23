@@ -25,7 +25,7 @@ export const informacoesPages: InformacaoPage[] = [
 
   {
     slug: "celular-nao-liga-boca-do-rio",
-    title: "Celular Não Liga na Boca do Rio | Reparo Avançado",
+    title: "Celular Não Liga na Boca do Rio? Avaliação Grátis",
     meta: "Celular que não liga na Boca do Rio, em Salvador? Diagnóstico antes do orçamento, loja no bairro e garantia de 90 dias no serviço.",
     h1: "Celular Não Liga na Boca do Rio",
     serviceSlug: "/celular-nao-liga",
@@ -40,7 +40,7 @@ export const informacoesPages: InformacaoPage[] = [
   },
   {
     slug: "celular-nao-liga-pituba",
-    title: "Celular Não Liga na Pituba | Reparo Avançado",
+    title: "Celular Não Liga na Pituba? O Que Testar Antes",
     meta: "Celular que não liga na Pituba, em Salvador? Veja o que testar e como funciona a coleta e entrega até a nossa loja, na Boca do Rio.",
     h1: "Celular Que Não Liga na Pituba",
     serviceSlug: "/celular-nao-liga",
@@ -55,7 +55,7 @@ export const informacoesPages: InformacaoPage[] = [
   },
   {
     slug: "celular-caiu-na-agua-boca-do-rio",
-    title: "Celular Caiu na Água na Boca do Rio | Reparo Avançado",
+    title: "Celular Caiu na Água na Boca do Rio? O Que Fazer Agora",
     meta: "Celular caiu na água ou molhou na Boca do Rio, em Salvador? Veja o que fazer na hora e traga para diagnóstico. Garantia de 90 dias.",
     h1: "Celular Caiu na Água na Boca do Rio",
     serviceSlug: "/celular-caiu-na-agua",
@@ -70,7 +70,7 @@ export const informacoesPages: InformacaoPage[] = [
   },
   {
     slug: "celular-caiu-na-agua-imbui",
-    title: "Celular Molhado no Imbuí: Diagnóstico | Reparo Avançado",
+    title: "Celular Molhado no Imbuí: Avaliação em Salvador",
     meta: "Celular caiu no mar, na piscina ou no banheiro e você está no Imbuí? Veja o que fazer e como pedir coleta e entrega até a Boca do Rio.",
     h1: "Celular Que Molhou para Quem Está no Imbuí",
     serviceSlug: "/celular-caiu-na-agua",
@@ -115,7 +115,7 @@ export const informacoesPages: InformacaoPage[] = [
   },
   {
     slug: "conserto-de-xiaomi-boca-do-rio",
-    title: "Conserto de Xiaomi na Boca do Rio | Reparo Avançado",
+    title: "Conserto de Xiaomi na Boca do Rio: Avaliação Grátis",
     meta: "Xiaomi, Redmi ou Poco com defeito na Boca do Rio, em Salvador? Tela, bateria, não liga ou reiniciando. Diagnóstico e garantia de 90 dias.",
     h1: "Conserto de Xiaomi, Redmi e Poco na Boca do Rio",
     serviceSlug: "/blog/assistencia-tecnica-xiaomi-salvador-conserto",
@@ -130,7 +130,7 @@ export const informacoesPages: InformacaoPage[] = [
   },
   {
     slug: "conserto-de-xiaomi-brotas",
-    title: "Conserto de Xiaomi em Brotas | Reparo Avançado",
+    title: "Xiaomi ou Redmi com Defeito em Brotas? Salvador",
     meta: "Xiaomi, Redmi ou Poco com defeito em Brotas, Salvador? Veja o que informar, como funciona a coleta e entrega e a garantia de 90 dias.",
     h1: "Conserto de Xiaomi, Redmi e Poco para Quem Está em Brotas",
     serviceSlug: "/blog/assistencia-tecnica-xiaomi-salvador-conserto",
@@ -177,8 +177,8 @@ export const informacoesPages: InformacaoPage[] = [
 
   {
     slug: "troca-de-bateria-iphone-11-salvador",
-    title: "Troca de Bateria iPhone 11 em Salvador | Reparo Avançado",
-    meta: "Troca de bateria do iPhone 11 em Salvador. Diagnóstico e orçamento gratuitos. Recuperamos a saúde do seu aparelho sem perda de dados e com 90 dias de garantia.",
+    title: "Vale a Pena Trocar a Bateria do iPhone 11? Salvador",
+    meta: "Troca de bateria do iPhone 11 em Salvador: veja os sinais de bateria gasta e quando trocar. Avaliação grátis e 90 dias de garantia.",
     h1: "Troca de Bateria iPhone 11 em Salvador",
     serviceSlug: "/troca-de-bateria",
     localSlug: "/assistencia-tecnica-salvador",
@@ -224,7 +224,7 @@ Horário de atendimento: Seg a Sex 8h–18h · Sáb 8h–17h · Dom fechado`
 
   {
     slug: "troca-de-tela-celular-boca-do-rio",
-    title: "Troca de Tela de Celular na Boca do Rio | Reparo Avançado",
+    title: "Troca de Tela de Celular na Boca do Rio: Avaliação",
     meta: "Troca de tela de celular na Boca do Rio, Salvador. Diagnóstico antes do orçamento, opções de tela para cada modelo e garantia de 90 dias.",
     h1: "Troca de Tela de Celular na Boca do Rio",
     serviceSlug: "/troca-de-tela",
@@ -268,7 +268,7 @@ Horário de atendimento: Seg a Sex 8h–18h · Sáb 8h–17h · Dom fechado`
   },
   {
     slug: "troca-de-tela-celular-pituba",
-    title: "Troca de Tela de Celular na Pituba | Reparo Avançado",
+    title: "Tela Quebrada na Pituba? Troca em Salvador",
     meta: "Troca de tela de celular para quem está na Pituba, em Salvador. Coleta e entrega do aparelho, diagnóstico antes do orçamento e garantia.",
     h1: "Troca de Tela de Celular para Quem Está na Pituba",
     serviceSlug: "/troca-de-tela",
@@ -403,7 +403,7 @@ Horário de atendimento: Seg a Sex 8h–18h · Sáb 8h–17h · Dom fechado`
   },
   {
     slug: "conserto-de-iphone-boca-do-rio",
-    title: "Conserto de iPhone na Boca do Rio | Reparo Avançado",
+    title: "Conserto de iPhone na Boca do Rio: Avaliação Grátis",
     meta: "Conserto de iPhone na Boca do Rio, Salvador: tela, bateria, placa, Face ID, câmera e conector de carga, com diagnóstico e garantia de 90 dias.",
     h1: "Conserto de iPhone na Boca do Rio",
     serviceSlug: "/conserto-de-iphone",
@@ -449,7 +449,7 @@ Horário de atendimento: Seg a Sex 8h–18h · Sáb 8h–17h · Dom fechado`
   },
   {
     slug: "conserto-de-iphone-pituba",
-    title: "Conserto de iPhone na Pituba | Reparo Avançado",
+    title: "iPhone com Defeito na Pituba? Avaliação em Salvador",
     meta: "Conserto de iPhone para quem está na Pituba, em Salvador. Coleta e entrega, diagnóstico antes do orçamento e garantia de 90 dias.",
     h1: "Conserto de iPhone para Quem Está na Pituba",
     serviceSlug: "/conserto-de-iphone",
@@ -497,7 +497,7 @@ Horário de atendimento: Seg a Sex 8h–18h · Sáb 8h–17h · Dom fechado`
   },
   {
     slug: "conserto-de-samsung-brotas",
-    title: "Conserto de Samsung em Brotas | Reparo Avançado",
+    title: "Conserto de Samsung em Brotas: Avaliação Grátis",
     meta: "Conserto de celular Samsung para quem está em Brotas, Salvador. Tela, bateria, conector e placa, com coleta e entrega e garantia.",
     h1: "Conserto de Samsung para Quem Está em Brotas",
     serviceSlug: "/conserto-de-celular",
@@ -541,7 +541,7 @@ Horário de atendimento: Seg a Sex 8h–18h · Sáb 8h–17h · Dom fechado`
   },
   {
     slug: "conserto-de-samsung-imbui",
-    title: "Conserto de Samsung no Imbuí | Reparo Avançado",
+    title: "Samsung com Defeito no Imbuí? Avaliação em Salvador",
     meta: "Conserto de celular Samsung para quem está no Imbuí, em Salvador. Samsung não liga, não carrega ou com bateria fraca? Diagnóstico e garantia.",
     h1: "Conserto de Samsung para Quem Está no Imbuí",
     serviceSlug: "/conserto-de-celular",
@@ -581,7 +581,7 @@ Horário de atendimento: Seg a Sex 8h–18h · Sáb 8h–17h · Dom fechado`
   },
   {
     slug: "celular-nao-carrega-boca-do-rio",
-    title: "Celular Não Carrega? Conserto na Boca do Rio",
+    title: "Celular Não Carrega na Boca do Rio? Cabo ou Conector",
     meta: "Celular não carrega ou carrega só em uma posição? Conserto de conector de carga na Boca do Rio, Salvador, com diagnóstico e garantia.",
     h1: "Celular Não Carrega? Conserto na Boca do Rio",
     serviceSlug: "/celular-nao-carrega",
@@ -623,7 +623,7 @@ Horário de atendimento: Seg a Sex 8h–18h · Sáb 8h–17h · Dom fechado`
   },
   {
     slug: "celular-nao-carrega-brotas",
-    title: "Celular Não Carrega? Conserto em Brotas",
+    title: "Celular Não Carrega em Brotas? Avaliação Grátis",
     meta: "Celular não carrega e você está em Brotas, Salvador? Conector, bateria ou placa: diagnóstico antes do orçamento, com coleta e entrega.",
     h1: "Celular Não Carrega? Atendimento para Quem Está em Brotas",
     serviceSlug: "/celular-nao-carrega",

@@ -104,7 +104,7 @@ const GuiaAssistencia = () => {
                 A tela é a interface principal do seu dispositivo e, por ser de vidro, o componente mais vulnerável a acidentes cotidianos. 
                 Se a tela do seu aparelho trincou, quebrou, apresenta manchas escuras ou o touch screen parou de responder, nós podemos ajudar. 
                 Realizamos a <Link to="/troca-de-tela" className="text-primary hover:underline font-semibold">Troca de Tela</Link> utilizando 
-                peças premium que preservam o brilho original, a nitidez das cores e a resposta tátil exata do fabricante. Nossos técnicos fazem a 
+                peças adequadas ao modelo, que buscam preservar o brilho, a nitidez das cores e a resposta ao toque. Nossos técnicos fazem a 
                 substituição com ferramentas adequadas para não danificar o chassi do celular e aplicam a vedação necessária.
               </p>
             </div>

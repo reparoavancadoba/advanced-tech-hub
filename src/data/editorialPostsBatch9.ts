@@ -59,7 +59,7 @@ export const editorialPostsBatch9: BlogPost[] = [
       {
         id: "solucao",
         title: "O Protocolo de Reparo Avançado",
-        content: "Trocar peças por tentativa e erro pode ser custoso. Na Reparo Avançado, nosso protocolo foca na precisão:\n\n1. **Descarte de Software:** Realizamos testes forçados no sistema para garantir que não é apenas um bug temporário do iOS.\n2. **Isolamento de Componentes:** Desconectamos os flexes das câmeras traseiras, grande-angulares, LiDAR e frontal. Se o aparelho voltar a ligar a lanterna ou dar imagem em apenas uma câmera, identificamos o módulo defeituoso em curto.\n3. **Análise de Placa:** Se a substituição do módulo da câmera não resolver, medimos as linhas de comunicação e alimentação na placa-mãe com multímetro e osciloscópio.\n\nRestauramos a qualidade fotográfica do seu iPhone com peças originais e garantia. Traga para um diagnóstico sem compromisso."
+        content: "Trocar peças por tentativa e erro pode ser custoso. Na Reparo Avançado, nosso protocolo foca na precisão:\n\n1. **Descarte de Software:** Realizamos testes forçados no sistema para garantir que não é apenas um bug temporário do iOS.\n2. **Isolamento de Componentes:** Desconectamos os flexes das câmeras traseiras, grande-angulares, LiDAR e frontal. Se o aparelho voltar a ligar a lanterna ou dar imagem em apenas uma câmera, identificamos o módulo defeituoso em curto.\n3. **Análise de Placa:** Se a substituição do módulo da câmera não resolver, medimos as linhas de comunicação e alimentação na placa-mãe com multímetro e osciloscópio.\n\nTrabalhamos para recuperar a qualidade fotográfica do seu iPhone, com garantia de 90 dias. Traga para um diagnóstico sem compromisso."
       }
     ]
   },

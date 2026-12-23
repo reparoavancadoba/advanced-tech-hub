@@ -1,4 +1,4 @@
-import { getServicePageForPost, EXTRA_SERVICE_LINKS } from "@/data/servicePage";
+import { getServicePageForPost, EXTRA_SERVICE_LINKS, EXTRA_POST_LINKS } from "@/data/servicePage";
 import { useParams, Link, Navigate } from "react-router-dom";
 import { MessageCircle, ChevronRight, Sparkles, AlertTriangle, Info, ArrowRight, Clock } from "lucide-react";
 import { getPostBySlug, allPosts, categoryLabels } from "@/data/blogData";
@@ -212,9 +212,10 @@ const BlogPost = () => {
 
   const matchedServiceUrl = getServicePageForPost(post);
   const extraService = EXTRA_SERVICE_LINKS[post.slug];
+  const extraPost = EXTRA_POST_LINKS[post.slug];
 
   return (
-    <SiteLayout>
+    <SiteLayout hideBottomBar={hideWhatsApp} whatsappHref={waLink}>
       <Helmet>
         <title>{getBlogTitles(post.slug, post.title).hydrated}</title>
         <meta name="description" content={post.metaDescription} />
@@ -408,6 +409,12 @@ const BlogPost = () => {
                         <Link to={extraService.to} className="text-[#0066FF] font-semibold hover:underline">{extraService.label}</Link>.
                       </p>
                     )}
+                    {extraPost && (
+                      <p className="mt-4">
+                        {extraPost.before}{" "}
+                        <Link to={extraPost.to} className="text-[#0066FF] font-semibold hover:underline">{extraPost.label}</Link>.
+                      </p>
+                    )}
                   </div>
                 </article>
               </div>
@@ -501,20 +508,6 @@ const BlogPost = () => {
         </div>
       </div>
 
-      {/* Mobile Sticky Bar */}
-      {!hideWhatsApp && (
-      <div className="md:hidden fixed bottom-0 left-0 right-0 bg-zinc-950 border-t border-zinc-800 p-4 z-50 shadow-[0_-10px_20px_-10px_rgba(0,0,0,0.5)]">
-        <a
-          href={waLink}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="w-full flex items-center justify-center gap-2 bg-[#25D366] text-white px-4 py-3.5 rounded-xl font-bold shadow-lg"
-        >
-          <MessageCircle className="w-5 h-5" />
-          Falar com Técnico Agora
-        </a>
-      </div>
-      )}
     </SiteLayout>
   );
 };

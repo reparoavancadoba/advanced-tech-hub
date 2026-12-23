@@ -80,28 +80,28 @@ export const servicosLocais: ServicoLocal[] = [
     name: "Troca de Tela",
     shortName: "Troca de Tela",
     description:
-      "Display premium com cores vibrantes e touch responsivo. Troca rápida com padrão de fábrica.",
+      "Troca de tela com opções para cada modelo, avaliação grátis e 90 dias de garantia.",
   },
   {
     slug: "troca-de-bateria",
     name: "Troca de Bateria",
     shortName: "Troca de Bateria",
     description:
-      "Saúde 100% restaurada com baterias de alta performance, instalação rápida e garantia.",
+      "Troca de bateria para celular, com avaliação grátis e 90 dias de garantia.",
   },
   {
     slug: "reparo-de-placa",
     name: "conserto de placa",
     shortName: "conserto de placa",
     description:
-      "Microeletrônica avançada. Recuperamos aparelhos condenados por outras oficinas.",
+      "Reparo de placa com diagnóstico antes do orçamento e 90 dias de garantia.",
   },
   {
     slug: "conserto-de-xiaomi",
     name: "Conserto de Xiaomi",
     shortName: "Conserto de Xiaomi",
     description:
-      "especialistas em todos os modelos Xiaomi e Redmi. Peças premium e atendimento ágil.",
+      "Conserto de Xiaomi, Redmi e Poco com avaliação grátis e 90 dias de garantia.",
   },
   {
     slug: "conserto-de-samsung",

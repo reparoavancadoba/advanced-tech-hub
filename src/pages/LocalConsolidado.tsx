@@ -133,7 +133,7 @@ const LocalConsolidado = ({ slug }: LocalConsolidadoProps) => {
               {local.h1}
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground mb-8 leading-relaxed">
-              {local.description} Moradores de {local.name} contam com orçamento rápido, leva e traz ou atendimento presencial no laboratório com padrão de fábrica.
+              {local.description} Moradores de {local.name} contam com orçamento pelo WhatsApp, coleta e entrega (consulte a disponibilidade) ou atendimento presencial na loja.
             </p>
             <a
               href={waLink}
@@ -152,7 +152,7 @@ const LocalConsolidado = ({ slug }: LocalConsolidadoProps) => {
       <section className="py-20 bg-secondary/10">
         <div className="container mx-auto px-4 max-w-5xl">
           <h2 className="text-3xl font-bold text-center mb-4 text-foreground">Serviços Disponíveis para {local.name}</h2>
-          <p className="text-muted-foreground text-center mb-12">Consertos rápidos realizados por profissionais focados com peças premium e garantia por escrito.</p>
+          <p className="text-muted-foreground text-center mb-12">Consertos realizados por profissionais focados, com avaliação grátis e garantia de 90 dias.</p>
           
           <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
             {Object.values(servicosConsolidados).map((serv) => (
@@ -192,7 +192,7 @@ const LocalConsolidado = ({ slug }: LocalConsolidadoProps) => {
               Precisa de conserto em {local.name}?
             </h2>
             <p className="text-muted-foreground mb-6 leading-relaxed">
-              Orçamento gratuito e sem compromisso. Atendimento imediato pelo WhatsApp — resposta em minutos!
+              Orçamento gratuito e sem compromisso. Atendimento pelo WhatsApp.
             </p>
             <a
               href={waLink}

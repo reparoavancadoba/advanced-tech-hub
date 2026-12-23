@@ -75,12 +75,12 @@ const services: ServiceDef[] = [
   {
     name: "Troca de Tela",
     slug: "troca-de-tela",
-    description: "Substituição completa do display com peças premium de padrão de fábrica. Restauramos cores vibrantes, touch responsivo e proteção contra riscos.",
+    description: "Substituição completa do display com opções de peça para cada modelo. Restauramos cores vibrantes, touch responsivo e proteção contra riscos.",
     problems: ["Tela trincada ou quebrada", "Touch não responde", "Manchas ou linhas na tela", "Display escuro com som funcionando"],
     causes: ["Queda do aparelho", "Pressão excessiva no bolso", "Impacto em superfície dura", "Defeito de fabricação"],
     solution: "Utilizamos componentes de alta performance com garantia. O serviço inclui troca do display completo (LCD/OLED + touch + vidro) com teste de qualidade rigoroso.",
     whenToSeek: "Procure oficina imediatamente se a tela apresentar qualquer rachadura, pois fragmentos de vidro podem causar lesões e umidade pode danificar componentes internos.",
-    costInfo: "O valor varia conforme o modelo. Oferecemos orçamento gratuito em 5 minutos pelo WhatsApp. Peças premium com garantia inclusa.",
+    costInfo: "O valor varia conforme o modelo. Oferecemos avaliação gratuita e orçamento pelo WhatsApp. Garantia de 90 dias.",
     appliesTo: ["iphone", "samsung", "xiaomi", "realme", "motorola"],
   },
   {
@@ -108,12 +108,12 @@ const services: ServiceDef[] = [
   {
     name: "Conector de Carga",
     slug: "conector-de-carga",
-    description: "Substituição do conector de carga com peças de qualidade de padrão de fábrica, restaurando o carregamento eficiente do seu aparelho.",
+    description: "Substituição do conector de carga com peças adequadas ao modelo, restaurando o carregamento eficiente do seu aparelho.",
     problems: ["Não carrega", "Carrega apenas em certa posição", "Carregamento lento", "Não reconhece cabo USB"],
     causes: ["Desgaste natural do conector", "Inserção forçada do cabo", "Acúmulo de sujeira", "Oxidação"],
     solution: "Troca completa do módulo de carga, incluindo teste de velocidade de carregamento e transferência de dados.",
     whenToSeek: "Ao notar que o carregamento se tornou inconsistente ou o cabo fica frouxo na entrada.",
-    costInfo: "Serviço rápido com peças premium. Orçamento gratuito e sem compromisso.",
+    costInfo: "Avaliação grátis e garantia de 90 dias. Orçamento sem compromisso.",
     appliesTo: ["iphone", "samsung", "xiaomi", "realme", "motorola"],
   },
   {
@@ -135,7 +135,7 @@ const services: ServiceDef[] = [
     causes: ["Entrada de líquido no alto-falante", "Queda do aparelho", "Acúmulo de poeira", "Desgaste do componente"],
     solution: "Substituição do alto-falante auricular ou principal com peças de alta performance e teste de qualidade sonora.",
     whenToSeek: "Quando perceber redução significativa no volume ou distorção do áudio.",
-    costInfo: "Peças premium com garantia. Orçamento em minutos pelo WhatsApp.",
+    costInfo: "Garantia de 90 dias. Orçamento pelo WhatsApp.",
     appliesTo: ["iphone", "samsung", "xiaomi", "realme", "motorola"],
   },
   {
@@ -296,7 +296,7 @@ export const problemPosts: BlogPost[] = [
     model: "Todos",
     service: problem,
     serviceSlug: slug,
-    description: `Solução profissional para ${problem.toLowerCase()} em Salvador. diagnóstico gratuito e conserto com peças premium na Boca do Rio.`,
+    description: `Solução profissional para ${problem.toLowerCase()} em Salvador. diagnóstico gratuito e conserto na Boca do Rio.`,
     problems: [`${problem} é um dos problemas mais comuns que recebemos`],
     causes: ["Diversas causas possíveis que requerem diagnóstico profissional"],
     solution: `diagnóstico completo com equipamentos de precisão e conserto direcionado na Reparo Avançado.`,

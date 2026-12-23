@@ -94,7 +94,7 @@ const Orcamento = () => {
           <div className="space-y-8">
             {[
               { step: "1", title: "Envie uma mensagem", desc: "Clique no botão do WhatsApp e descreva o problema do seu aparelho (pode mandar foto ou vídeo)." },
-              { step: "2", title: "Receba o orçamento", desc: "Em minutos, nosso técnico analisa e envia o valor exato do serviço com prazo de entrega." },
+              { step: "2", title: "Receba o orçamento", desc: "Nosso técnico analisa e envia o valor pelo WhatsApp depois da avaliação, antes de você autorizar o serviço." },
               { step: "3", title: "Aprove e traga o aparelho", desc: "Se concordar, traga seu celular na nossa Assistência técnica na Boca do Rio. Sem surpresas no final." },
             ].map((item) => (
               <div key={item.step} className="flex items-start gap-4">

@@ -3,65 +3,64 @@ import { useLocation } from "react-router-dom";
 import Navbar from "@/components/Navbar";
 import FooterSection from "@/components/FooterSection";
 import WhatsAppFab from "@/components/WhatsAppFab";
+import MobileBottomBar from "@/components/MobileBottomBar";
 import { Helmet } from "react-helmet-async";
 
 interface SiteLayoutProps {
   children: ReactNode;
   showFooter?: boolean;
+  hideBottomBar?: boolean;
+  whatsappHref?: string;
 }
 
-const SiteLayout = ({ children, showFooter = true }: SiteLayoutProps) => {
+const SiteLayout = ({ children, showFooter = true, hideBottomBar = false, whatsappHref }: SiteLayoutProps) => {
   const location = useLocation();
+  const barWhatsApp =
+    whatsappHref ||
+    `https://wa.me/5571991981437?text=${encodeURIComponent(`Olá, vim pelo site (${location.pathname}). Quero um orçamento para o meu aparelho. Modelo e defeito: `)}`;
 
   useEffect(() => {
-    const handleWhatsAppClick = (e: MouseEvent) => {
-      const target = e.target as HTMLElement;
-      const link = target.closest('a');
-      
-      if (link && (link.href.includes('wa.me') || link.href.includes('whatsapp.com') || link.href.includes('/whatsapp'))) {
-        e.preventDefault();
-        
-        let pageType = 'outros';
-        let serviceName = 'nenhum';
-        const path = location.pathname;
-        
-        if (path === '/') {
-          pageType = 'home';
-        } else if (path.startsWith('/blog')) {
-          pageType = 'blog';
-        } else if (path.startsWith('/assistencia-tecnica')) {
-          pageType = 'servico-local';
-        } else if (path.startsWith('/conserto')) {
-          pageType = 'servico-local';
-          serviceName = path.split('/')[2] || 'nenhum';
-        } else {
-          pageType = 'servico';
-          serviceName = path.split('/')[1] || 'nenhum';
-        }
-        
-        // Track event
-        if (typeof window !== 'undefined' && (window as any).gtag) {
-          (window as any).gtag('event', 'whatsapp_click', {
-            page_location: window.location.href,
-            page_type: pageType,
-            service_name: serviceName,
-            ...(path.startsWith('/blog/') ? { article_slug: path.replace(/^\/blog\//, '').replace(/\/$/, '') } : {})
-          });
-        }
-        
-        // Delay to allow GA4 to fire
-        setTimeout(() => {
-          if (link.target === '_blank') {
-            window.open(link.href, '_blank');
-          } else {
-            window.location.href = link.href;
-          }
-        }, 150);
+    // Mede clique em WhatsApp, ligação e rota sem bloquear a navegação (beacon).
+    const handleCtaClick = (e: MouseEvent) => {
+      const target = e.target as HTMLElement | null;
+      const link = target?.closest?.("a") as HTMLAnchorElement | null;
+      if (!link || !link.href) return;
+      const href = link.href;
+      let eventName = "";
+      if (href.includes("wa.me") || href.includes("whatsapp.com") || href.includes("/whatsapp")) eventName = "whatsapp_click";
+      else if (href.startsWith("tel:")) eventName = "call_click";
+      else if (/google\.com\/maps|maps\.google\.com|waze\.com/.test(href)) eventName = "route_click";
+      if (!eventName) return;
+
+      const path = location.pathname.replace(/\/$/, "") || "/";
+      let pageType = "outros";
+      let serviceName = "nenhum";
+      if (path === "/") pageType = "home";
+      else if (path.startsWith("/blog")) pageType = "blog";
+      else if (path.startsWith("/assistencia-tecnica")) pageType = "servico-local";
+      else if (path.startsWith("/informacoes")) pageType = "informacoes";
+      else if (path.startsWith("/conserto/")) { pageType = "servico-local"; serviceName = path.split("/")[2] || "nenhum"; }
+      else { pageType = "servico"; serviceName = path.split("/")[1] || "nenhum"; }
+
+      const marked = link.closest("[data-cta]")?.getAttribute("data-cta");
+      const ctaLocation = marked || (link.closest("[data-mobile-bar]") ? "barra_mobile" : link.closest("header,nav") ? "cabecalho" : link.closest("footer") ? "rodape" : link.className.includes("fixed") ? "botao_flutuante" : "conteudo");
+
+      const gtag = (window as any).gtag;
+      if (typeof gtag === "function") {
+        gtag("event", eventName, {
+          page_path: path,
+          page_location: window.location.href,
+          page_type: pageType,
+          service_name: serviceName,
+          cta_location: ctaLocation,
+          ...(path.startsWith("/blog/") ? { article_slug: path.replace(/^\/blog\//, "") } : {}),
+          transport_type: "beacon",
+        });
       }
     };
 
-    document.addEventListener('click', handleWhatsAppClick);
-    return () => document.removeEventListener('click', handleWhatsAppClick);
+    document.addEventListener("click", handleCtaClick, true);
+    return () => document.removeEventListener("click", handleCtaClick, true);
   }, [location.pathname]);
   const localBusinessSchema = {
     "@context": "https://schema.org",
@@ -108,9 +107,10 @@ const SiteLayout = ({ children, showFooter = true }: SiteLayoutProps) => {
         </script>
       </Helmet>
       <Navbar />
-      <main className="pt-16">{children}</main>
+      <main className={hideBottomBar ? "pt-16" : "pt-16 pb-20 md:pb-0"}>{children}</main>
       {showFooter && <FooterSection />}
       <WhatsAppFab />
+      {!hideBottomBar && <MobileBottomBar whatsappHref={barWhatsApp} />}
     </div>
   );
 };

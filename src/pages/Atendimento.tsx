@@ -26,11 +26,11 @@ const Atendimento = () => {
   const benefits = [
     { icon: Zap, title: "Atendimento Rápido", desc: "avaliação imediato e conserto no mesmo dia, sempre que possível." },
     { icon: ShieldCheck, title: "Garantia Real", desc: "Todos os serviços com garantia formal e atendimento comercial pós-atendimento." },
-    { icon: Wrench, title: "Peças de Alta Performance", desc: "Componentes premium com padrão de fábrica e qualidade certificada." },
+    { icon: Wrench, title: "Garantia de 90 Dias", desc: "Peças adequadas ao modelo e garantia nos serviços realizados." },
   ];
 
   return (
-    <SiteLayout>
+    <SiteLayout hideBottomBar>
       <Helmet>
         <title>{title}</title>
         <meta name="description" content={description} />
@@ -129,7 +129,7 @@ const Atendimento = () => {
             Por que escolher nossa {servico.shortName.toLowerCase()} no {bairro.name}?
           </h3>
           <p className="text-muted-foreground mb-4">
-            Atendemos moradores do <strong>{bairro.name}</strong> e bairros vizinhos com agilidade total. Ao solicitar {servico.shortName.toLowerCase()} no {bairro.name}, você recebe avaliação atendimento comercial, orçamento transparente sem surpresas e garantia formal por escrito. O contato é direto via WhatsApp — tire suas dúvidas sobre {servico.shortName.toLowerCase()} em minutos e agende seu atendimento no {bairro.name} hoje mesmo.
+            Atendemos moradores do <strong>{bairro.name}</strong> e bairros vizinhos com agilidade total. Ao solicitar {servico.shortName.toLowerCase()} no {bairro.name}, você recebe avaliação atendimento comercial, orçamento transparente sem surpresas e garantia formal por escrito. O contato é direto via WhatsApp — tire suas dúvidas sobre {servico.shortName.toLowerCase()} e agende seu atendimento no {bairro.name} hoje mesmo.
           </p>
           <div className="text-center mt-10">
             <a

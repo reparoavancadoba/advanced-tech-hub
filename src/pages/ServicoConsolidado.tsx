@@ -26,7 +26,7 @@ const ServicoConsolidado = ({ slug }: ServicoConsolidadoProps) => {
 
   const benefits = [
     { icon: Zap, title: "Atendimento Direto na Loja", desc: "Sem agendamento, por ordem de chegada, com orçamento antes do serviço." },
-    { icon: ShieldCheck, title: "Garantia por Escrito", desc: "Fornecemos garantia de 3 meses em todas as peças premium instaladas." },
+    { icon: ShieldCheck, title: "Garantia por Escrito", desc: "Garantia de 90 dias nos serviços realizados." },
     { icon: Wrench, title: "Laboratório de Ponta", desc: "Equipamentos profissionais de soldagem BGA, microscópios e ferramentas específicas." },
   ];
 
@@ -220,6 +220,15 @@ const ServicoConsolidado = ({ slug }: ServicoConsolidadoProps) => {
           </div>
         </div>
       </section>
+
+      {service.priceFrom && (
+        <section className="pb-10">
+          <div className="container mx-auto px-4 max-w-4xl">
+            <p className="text-lg font-semibold text-foreground">A partir de {service.priceFrom.value}</p>
+            <p className="text-muted-foreground">{service.priceFrom.note}</p>
+          </div>
+        </section>
+      )}
 
       {service.sections && service.sections.length > 0 && (
         <section className="pb-20">

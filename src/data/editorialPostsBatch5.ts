@@ -283,7 +283,7 @@ export const editorialPostsBatch5: BlogPost[] = [
     service: "Troca de Tela Tablet",
     serviceSlug: "troca-de-tela",
     description: "É uma cena super comum nas famílias baianas: um momento de descuido, a criança derruba o iPad no azulejo, e a tela imensa de 10 polegadas se torna uma teia de aranha de vidro perigosa para os dedos.",
-    tldr: "iPads precisam de mão de obra experiente devido ao seu tamanho e fragilidade do frame. Se a imagem do seu iPad está perfeita, a depender do modelo nós conseguimos trocar apenas o 'Touch / Vidro' mantendo seu LCD (Imagem) 100% original. Se for um modelo de tela laminada (iPad Pro), aplicamos as melhores telas completas Premium do mercado.",
+    tldr: "iPads precisam de mão de obra experiente devido ao seu tamanho e fragilidade do frame. Se a imagem do seu iPad está perfeita, a depender do modelo nós conseguimos trocar apenas o 'Touch / Vidro' mantendo o LCD (imagem) do aparelho, quando o modelo permite. Se for um modelo de tela laminada (iPad Pro), aplicamos as melhores telas completas Premium do mercado.",
     problems: [
       "iPad com vidro cheio de fissuras",
       "Toque fantasma ('Ghost touch') - a tela fica clicando sozinha",

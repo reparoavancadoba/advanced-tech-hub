@@ -12,7 +12,7 @@ const LocaisDeAtendimento = () => {
   const canonical = "https://site.reparoavancado.com.br/locais-de-atendimento";
 
   return (
-    <SiteLayout>
+    <SiteLayout hideBottomBar>
       <Helmet>
         <title>{title}</title>
         <meta name="description" content={description} />

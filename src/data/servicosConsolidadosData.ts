@@ -14,6 +14,8 @@ export interface ServicoConsolidadoData {
   solution: string;
   // Blocos de texto extras (React e prerender)
   sections?: { title: string; paragraphs: string[] }[];
+  // Valor "a partir de" aprovado pelo Paulo (ex.: { value: "R$ 150", note: "..." }). Sem valor aprovado, não preencher: nada é exibido.
+  priceFrom?: { value: string; note: string };
   // Links para paginas de modelo/defeito e servicos relacionados
   links?: { to: string; label: string }[];
   faqs: FAQItem[];
@@ -119,7 +121,7 @@ export const servicosConsolidados: Record<string, ServicoConsolidadoData> = {
     title: "Troca de Tela de Celular em Salvador | Reparo Avançado",
     h1: "Troca de Tela de Celular em Salvador",
     metaDescription: "Substituição de tela trincada ou touch quebrado para iPhone, Samsung, Xiaomi e Motorola. Display premium, serviço rápido e garantia na Boca do Rio.",
-    description: "Se a tela do seu celular quebrou, manchou ou parou de responder ao toque, nossa troca de tela celular é a solução definitiva. Fazemos a troca de tela iphone e a troca de tela samsung, seja para um display manchado ou para uma tela quebrada iphone, utilizando peças premium e devolvendo a qualidade original.",
+    description: "Se a tela do seu celular quebrou, manchou ou parou de responder ao toque, nossa troca de tela celular é a solução definitiva. Fazemos a troca de tela iphone e a troca de tela samsung, seja para um display manchado ou para uma tela quebrada iphone, com avaliação e orçamento antes do serviço.",
     supportedBrands: ["iPhone (Apple)", "Samsung Galaxy", "Xiaomi (Redmi/Poco)", "Motorola", "Realme"],
     problems: [
       "Vidro trincado ou completamente estilhaçado",

@@ -340,7 +340,7 @@ export const editorialPostsBatch4: BlogPost[] = [
     service: "Troca de Conector de Carga",
     serviceSlug: "conector-de-carga",
     description: "A chegada do USB-C na linha iPhone 15 trouxe muita praticidade, mas os clientes da Apple estão começando a enfrentar os velhos problemas de desgaste, mau contato e cabos não reconhecidos.",
-    tldr: "O USB-C no iPhone 15 tem uma pinagem sensível. Sujeira densa (fiapo de bolso) espremida no fundo, ou uso de cabos Android baratos que forçam a entrada mecânica podem quebrar a porta. Fazemos limpeza ultrassônica do conector ou a troca completa do flex de carga do iPhone 15 com peças originais e garantia.",
+    tldr: "O USB-C no iPhone 15 tem uma pinagem sensível. Sujeira densa (fiapo de bolso) espremida no fundo, ou uso de cabos Android baratos que forçam a entrada mecânica podem quebrar a porta. Fazemos limpeza ultrassônica do conector ou a troca completa do flex de carga do iPhone 15, com garantia de 90 dias.",
     problems: [
       "Cabo não entra até o final e fica bambo",
       "Carrega de um lado do cabo, mas não do outro",
@@ -352,7 +352,7 @@ export const editorialPostsBatch4: BlogPost[] = [
       "Pinos centrais do USB-C entortados por forçar cabo USB-A na entrada",
       "Umidade acumulada que causou oxidação nas trilhas do flex"
     ],
-    solution: "[DICA] Traga para nós primeiro! Muitas vezes o cliente acha que precisa trocar, mas realizamos uma Limpeza Técnica Especializada sob microscópio que remove um bloco de poeira petrificada e o carregamento volta na hora! Se estiver quebrado de fato, realizamos a troca completa do flex (microfone + carga). [/DICA]",
+    solution: "[DICA] Traga para nós primeiro! Muitas vezes o cliente acha que precisa trocar, mas realizamos uma Limpeza Técnica Especializada sob microscópio que remove um bloco de poeira petrificada e o carregamento pode voltar ao normal. Se estiver quebrado de fato, realizamos a troca completa do flex (microfone + carga). [/DICA]",
     whenToSeek: "Antes de tentar enfiar agulhas ou clipes de papel em casa! Você pode quebrar os pinos centrais que transferem os dados e piorar o problema 100x.",
     costInfo: "Limpeza técnica é um valor simbólico ou cortesia da casa. A troca do flex tem orçamento gratuito. Consulte via WhatsApp.",
     relatedSlugs: ["aviso-umidade-detectada", "celular-motorola-nao-carrega", "conector-carga-iphone-mau-contato-limpeza-troca"],
@@ -415,7 +415,7 @@ export const editorialPostsBatch4: BlogPost[] = [
     service: "Conserto Local",
     serviceSlug: "conserto-de-celular",
     description: "Quebrou o celular em Salvador e não sabe em quem confiar? O medo de ter peças roubadas ou ser cobrado preços abusivos afasta muitas pessoas de assistências comuns. Conheça a transparência da Reparo Avançado.",
-    tldr: "Localizada na Rua Abelardo Andrade de Carvalho, 8, no coração da Boca do Rio (perto do Imbuí, Pituba e Paralela), a Reparo Avançado é referência local. Mais de 5.000 clientes satisfeitos, 5.0 estrelas no Google e orçamentos via WhatsApp em 5 minutos. Trabalhamos na frente do cliente com peças Premium e Garantia rígida.",
+    tldr: "Localizada na Rua Abelardo Andrade de Carvalho, 8, no coração da Boca do Rio (perto do Imbuí, Pituba e Paralela), a Reparo Avançado é referência local. Mais de 5.000 clientes satisfeitos, 5,0 no Google e orçamento pelo WhatsApp. Avaliação grátis e garantia de 90 dias.",
     problems: [
       "Necessidade de reparo urgente no mesmo dia",
       "Medo de assistências técnicas desonestas",
