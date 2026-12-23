@@ -1308,7 +1308,7 @@ export const editorialPostsBatch17: BlogPost[] = [
     solution: "Na avaliação, o técnico confere se o dano está só no vidro ou também no display, no touch e na parte interna, e informa o orçamento antes de qualquer serviço. Quando a troca de tela é indicada, o aparelho volta a funcionar com a tela nova. O serviço tem 90 dias de garantia. Pergunte no WhatsApp sobre as opções de peça disponíveis para o seu modelo.",
     whenToSeek: "Leve o aparelho assim que a tela trincar: vidro quebrado piora com o uso, pode machucar o dedo e deixa entrar poeira e umidade. Se houver manchas ou linhas, evite apertar a tela.",
     costInfo: "O valor depende do defeito e da peça. Faça a avaliação grátis e receba o orçamento exato antes de decidir.",
-    relatedSlugs: ["galaxy-a54-bateria-acabando-rapido-salvador","s22-linha-verde-tela-samsung-salvador","tela-samsung-mancha-verde-linhas-salvador"],
+    relatedSlugs: ["galaxy-a54-bateria-acabando-rapido-salvador","s22-linha-verde-tela-samsung-salvador","galaxy-a14-tela-quebrada-troca-salvador"],
     keywords: ["tela Galaxy A54 quebrada","troca de tela Galaxy A54 Salvador","conserto tela Galaxy A54","Galaxy A54 touch não funciona"],
     isEditorial: true,
     author: "Equipe Reparo Avançado",

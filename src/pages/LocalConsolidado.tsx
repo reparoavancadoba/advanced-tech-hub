@@ -179,7 +179,7 @@ const LocalConsolidado = ({ slug }: LocalConsolidadoProps) => {
           <div className="bg-card border border-primary/20 rounded-2xl p-8 md:p-10 shadow-lg">
             <div className="flex flex-wrap items-center justify-center gap-4 mb-5 text-sm">
               <span className="inline-flex items-center gap-1.5 bg-yellow-500/10 text-yellow-600 font-semibold px-3 py-1 rounded-full">
-                ⭐ 4.9 no Google
+                ⭐ 5,0 no Google
               </span>
               <span className="inline-flex items-center gap-1.5 bg-primary/10 text-primary font-semibold px-3 py-1 rounded-full">
                 <Shield className="w-3.5 h-3.5" /> experiência desde 2018

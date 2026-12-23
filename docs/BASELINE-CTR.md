@@ -214,3 +214,25 @@ Indexacao manual (maximo 11 por dia, o Paulo faz na mao):
 - Cada URL e https://site.reparoavancado.com.br/blog/<slug>. As 3 de 10/12 que o Paulo ja indexou podem ser puladas.
 - Leitura do efeito: 05/01/2027 (14 dias), janelas iguais, so vale com 10+ cliques de diferenca.
 - Registro de 20/12/2026: o Paulo indexou 10 das 11 URLs do dia 21/12 (todas menos conserto-placa-mae-iphone-curto). Data de indexacao para a leitura: 20/12/2026. Pendentes: conserto-placa-mae-iphone-curto, celular-carrega-mas-nao-liga-causas, garantia-de-conserto-de-celular-o-que-perguntar, samsung-nao-reconhece-cartao-sd-armazenamento (proximo lote de indexacao).
+
+### 5.6 Lote 15 (23/12/2026): correcoes objetivas de confianca e piloto Xiaomi sem preco
+
+Base: plano de 23/12 aprovado pelo Paulo. Sem piso de preco aprovado, nenhum "a partir de R$" foi publicado. Sem pagina nova, sem mudar slug.
+
+Mudancas (7 posts, nenhum dentro de janela de medicao aberta, nenhum congelado):
+- assistencia-tecnica-xiaomi-salvador-conserto: titulo "Assistencia Tecnica Xiaomi em Salvador: Avaliacao Gratis" (tinha "Salvador?" duplicado) e meta nova (a antiga terminava cortada em "e.").
+- xiaomi-nao-liga-e-nao-carrega-o-que-fazer: titulo com "em Salvador" e "Avaliacao Gratis". Link para a pagina de assistencia Xiaomi em 3o lugar nos relacionados.
+- troca-bateria-samsung-galaxy-salvador e troca-conector-carga-usb-c-celular-salvador: titulo com "em Salvador" e meta sem "vedacao original" nem "orcamento gratis".
+- conserto-motorola-moto-g-edge-salvador, onde-consertar-celular-rapido-boca-do-rio-salvador, tablet-ipad-tela-quebrada-troca-salvador: meta sem "5 Estrelas", "servico na hora" e "qualidade original", todas com ate 155 caracteres.
+- galaxy-a14-tela-quebrada-troca-salvador (0 links recebidos) passa a ser relacionado de galaxy-a54-tela-quebrada-troca-salvador.
+- Selo "4.9 no Google" das paginas locais passa a "5,0 no Google" (Paulo confirmou 5,0 com 167 avaliacoes em 20/12).
+
+Hipotese: titulo e meta sem claim sem prova e com a consulta real aumentam o CTR nesses posts. Metrica: cliques e CTR por pagina, janelas iguais de 16 dias, bruto. Leitura: 08/01/2027 (16 dias depois da indexacao de 24/12) contra a janela anterior de 16 dias.
+
+Nao feito e por que: metas longas de aviso-umidade-detectada e xiaomi-redmi-tela-manchada-linhas-coloridas (congeladas) e das paginas locais boca-do-rio-e-orla e brotas (156 caracteres, ganho minimo). Nenhum preco "a partir de" (falta piso aprovado). Barra mobile Ligar/WhatsApp/Rotas ja existe (MobileBottomBar). O "so 1 pagina com tel:" do levantamento era efeito do HTML estatico: a barra e desenhada pelo React.
+
+Pendencias do Paulo: piso "a partir de" por categoria (Xiaomi tela/bateria, iPhone tela/bateria, Samsung tela/bateria, placa), link do Maps, fotos reais, condicoes de coleta/entrega, prazo tipico e garantia por peca.
+
+Indexacao manual (max 11 por dia):
+- Dia 24/12 (11): assistencia-tecnica-xiaomi-salvador-conserto; xiaomi-nao-liga-e-nao-carrega-o-que-fazer; troca-bateria-samsung-galaxy-salvador; troca-conector-carga-usb-c-celular-salvador; conserto-motorola-moto-g-edge-salvador; onde-consertar-celular-rapido-boca-do-rio-salvador; tablet-ipad-tela-quebrada-troca-salvador; conserto-placa-mae-iphone-curto; celular-carrega-mas-nao-liga-causas; garantia-de-conserto-de-celular-o-que-perguntar; samsung-nao-reconhece-cartao-sd-armazenamento (as 4 ultimas so se ainda nao foram indexadas).
+- Dia 25/12 (2): galaxy-a14-tela-quebrada-troca-salvador; galaxy-a54-tela-quebrada-troca-salvador.

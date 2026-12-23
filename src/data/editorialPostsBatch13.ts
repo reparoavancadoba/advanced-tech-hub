@@ -60,7 +60,7 @@ export const editorialPostsBatch13: BlogPost[] = [
   },
   {
     slug: "xiaomi-nao-liga-e-nao-carrega-o-que-fazer",
-    title: "Xiaomi Não Liga e Não Carrega? Causas e O Que Fazer",
+    title: "Xiaomi Não Liga e Não Carrega em Salvador? Avaliação Grátis",
     h1: "Xiaomi Não Liga e Não Carrega: Causas e o Que Testar",
     metaDescription: "Xiaomi, Redmi ou Poco não liga e não carrega? Teste cabo, carregador e conector antes de levar e veja quando é bateria ou placa. Avaliação grátis.",
     category: "geral" as Category,
@@ -78,7 +78,7 @@ export const editorialPostsBatch13: BlogPost[] = [
     solution: "Se nenhum desses testes fizer o Xiaomi responder, o defeito provavelmente é de hardware. Na Reparo Avançado, o diagnóstico técnico vem antes do orçamento, que é gratuito, e o reparo sai com 90 dias de garantia. Para quem não pode ir até a Boca do Rio, há coleta e entrega do aparelho.",
     whenToSeek: "Se mesmo trocando carregador e cabo, ou fazendo a limpeza superficial com cuidado, o aparelho seguir inoperante.",
     costInfo: "Diagnóstico técnico não tem custo. Após aprovação o serviço sai com garantia de 90 dias.",
-    relatedSlugs: ["celular-xiaomi-nao-liga-o-que-fazer", "xiaomi-desligou-do-nada-e-nao-liga-mais", "celular-carrega-mas-nao-liga-causas", "celular-liga-mas-a-tela-nao-acende"],
+    relatedSlugs: ["celular-xiaomi-nao-liga-o-que-fazer", "xiaomi-desligou-do-nada-e-nao-liga-mais", "assistencia-tecnica-xiaomi-salvador-conserto", "celular-carrega-mas-nao-liga-causas", "celular-liga-mas-a-tela-nao-acende"],
     isEditorial: true,
     author: "Equipe Reparo Avançado",
     datePublished: new Date().toISOString().split('T')[0],

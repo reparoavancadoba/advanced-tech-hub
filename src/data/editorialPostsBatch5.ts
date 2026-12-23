@@ -276,7 +276,7 @@ export const editorialPostsBatch5: BlogPost[] = [
     slug: "tablet-ipad-tela-quebrada-troca-salvador",
     title: "Troca de Tela de iPad Quebrada em Salvador (Vidro e Touch)",
     h1: "Conserto e Troca de Vidro de iPad (Tablet) na Boca do Rio",
-    metaDescription: "Crianças deixaram o iPad cair? Não corra riscos com cacos de vidro! Trocamos apenas o vidro externo ou a tela completa de iPads mantendo a qualidade original.",
+    metaDescription: "iPad com a tela quebrada? Veja como funciona a troca em Salvador, o que muda entre trocar o vidro ou a tela completa e peça avaliação grátis.",
     category: "iphone", // Fits under Apple universe
     brand: "Apple",
     model: "iPad Normal, Air, Mini, Pro",
